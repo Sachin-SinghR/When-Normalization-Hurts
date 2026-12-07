@@ -1,0 +1,892 @@
+raw text,raw_translated,normalized,normalized_translated,bleu,chef
+main delhi se belong krti hu,I belong to Delhi.,main delhi se belong karatee hu,I belong to Delhi.,100.0,100.0
+hindi me mauj lena aasaan hai na,It is easy to have fun in Hindi.,hindi mein mauj lena aasaan hai na,It is easy to have fun in Hindi.,100.0,100.0
+kabhi kabhi yaad kar lena chahiye,Sometimes you should remember.,kabhee kabhee yaad kar lena chaahie,Sometimes you should remember.,100.0,100.0
+jab mai aunga n jis hotel mai rukunga,"When I come, I will stay at that hotel.",jab maee aaoonga na jis hotel maee rukoonga,"When I come, I will stay at that hotel.",100.0,100.0
+bcoz snap bahut dangerous app h,Because the snap app is very dangerous.,because snap bahut dangerous app hai,Because the snap app is very dangerous.,100.0,100.0
+surname to bahot easy ho jayega,The surname will become very easy.,surname to bahut easy ho jaayega,The surname will become very easy.,100.0,100.0
+tumhe kaise pata maine profile kholi,"""How did you know I opened a profile?""",tumhe kaise pata mainne profile kholee,"""How did you know I opened a profile?""",100.0,100.0
+meri girlfriend was getting attached to me very fast,My girlfriend was getting attached to me very fast.,meree girlfriend was getting attached to me very fast,My girlfriend was getting attached to me very fast.,100.0,100.0
+din bhar toh kaam karta hu,I work throughout the day.,din bhar toh kaam karata hu,I work throughout the day.,100.0,100.0
+hme to apse pehli nazar me pyaar ho gaya,We fell in love with you at first sight.,hame to aapase pahalee najar mein pyaar ho gaya,We fell in love with you at first sight.,100.0,100.0
+intejar ka fal meetha lagg raha hai,The waiting fruit is sweet.,intajaar ka phal meetha lag raha hai,The waiting fruit is sweet.,100.0,100.0
+kabhi kabhi avai bhej dete hai,Sometimes they send us.,kabhee kabhee avai bhej dete hai,Sometimes they send us.,100.0,100.0
+its ok tabhi to ye safe hai,"It's okay, you are safe.",its okay tabhee to ye safe hai,"It's okay, you are safe.",100.0,100.0
+ek movie meko hadd pasand haii,One movie is liked by everyone.,ek movie meko hadd pasand hai,One movie is liked by everyone.,100.0,100.0
+nai nai aisa kuch bhi nahi hai,There is nothing new.,nai nai aisa kuchh bhee nahin hai,There is nothing new.,100.0,100.0
+agar kuch na aaye to i can help,If nothing comes then I can help.,agar kuchh na aaye to i can help,If nothing comes then I can help.,100.0,100.0
+ye to jyada serious ho gya,This has become too serious.,ye to jyaada serious ho gaya,This has become too serious.,100.0,100.0
+tum aaj phli baar try kiye,You tried for the first time today.,tum aaj pahalee baar try kiye,You tried for the first time today.,100.0,100.0
+mera ho sakta morning me net na chale,"""My internet is not working in the morning.""",mera ho sakata morning mein internet na chale,"""My internet is not working in the morning.""",100.0,100.0
+pune nice bahot dur se ho yr,Pune is very far from here.,pune nice bahut door se ho yar,Pune is very far from here.,100.0,100.0
+soo jaa bhai sab ladke h iss grp mein,"So go brother, all the boys are in this group.",so jaa bhai sab ladke h iss group mein,"So go brother, all the boys are in this group.",100.0,100.0
+mereko ye naam mummy ne dia,"This is the Standard English translation of the given Hinglish sentence:
+
+""Mummy gave me this name.""",mereko ye naam mummy ne die,"This is the Standard English translation of the given Hinglish sentence:
+
+""Mummy gave me this name.""",100.0,100.0
+kuch le lete kisi station par,Some take at a certain station.,kuchh le lete kisee station par,Some take at a certain station.,100.0,100.0
+yei to tragedy hai apn log ke saath,This is a tragedy with your own people.,ye to tragedy hai apana log ke saath,This is a tragedy with your own people.,100.0,100.0
+jaise maine kabhi apna practical nahi likha,"""As I have never written my own practical""",jaise mainne kabhee apana practical nahin likha,"""As I have never written my own practical""",100.0,100.0
+to sahi kar do na time ko,"Do it right, don't waste time.",to sahee kar do na time ko,"Do it right, don't waste time.",100.0,100.0
+tum se baatein krne mein maza aa rha hai,You are enjoying talking to me.,tum se baaten karane mein maza aa raha hai,You are enjoying talking to me.,100.0,100.0
+appke name ka meaning kya hai,What is the meaning of your name?,aapake name ka meaning kya hai,What is the meaning of your name?,100.0,100.0
+mai to tumhare baare sb kuch jaan na chahta hu,"""I don't want to know everything about you.""",maee to tumhaare baare sab kuchh jaan na chaahata hu,"""I don't want to know everything about you.""",100.0,100.0
+mere to tears aa gye the,My eyes are filled with tears.,mere to tears aa gae the,My eyes are filled with tears.,100.0,100.0
+to ab future ka kya plan hai,What are your plans for the future?,to ab future ka kya plaan hai,What are your plans for the future?,100.0,100.0
+up ka rang dikh rha h,The color of the sky is visible.,up ka rang dikh raha h,The color of the sky is visible.,100.0,100.0
+diana mam yaar aapka nature achha laga meko,"""Diana mam, I like your nature, it seems good to me.""",diana mam yaar aapaka nature achchha laga mereko,"""Diana mam, I like your nature, it seems good to me.""",100.0,100.0
+mujhe pta hai mai hi hu reason,I know I am the reason.,mujhe pata hai main hee hu reason,I know I am the reason.,100.0,100.0
+mein kya keh rha hoon secretly,I am secretly saying something.,mein kya kah raha hoon secretly,I am secretly saying something.,100.0,100.0
+hmm tu itna hasti kau he sach sach bata yarr u also like to chat wid me,"""Hey, you are so much fun, let's talk honestly, you also like to chat with me, right?""",hmm tu itna hasti kau he sach sach bata yarr you also like to chat with me,"""Hey, you are so much fun, let's talk honestly, you also like to chat with me, right?""",100.0,100.0
+nahi pata yaar actually mer ticket mere friend ne nikala hai so usko pata hai,"""I don't know, actually my friend has taken my ticket so he knows.""",nahin pata yaar actually mere ticket mere friend ne nikala hai so usako pata hai,"""I don't know, actually my friend has taken my ticket so he knows.""",100.0,100.0
+u closee ur eyess in excitmnt,You close your eyes in excitement.,you close your eyes in excitement,You close your eyes in excitement.,100.0,100.0
+yes thats true but san ka apna hi maza hai,"""Yes, that's true, but San has his own fun.""",yes thats true but san ka apana hee maza hai,"""Yes, that's true, but San has his own fun.""",100.0,100.0
+vse apka pura nm kya hai,What is your full name?,vaise aapaka poora naam kya hai,What is your full name?,100.0,100.0
+tum hi kuch poocho ya batao,You ask or tell something.,tum hee kuchh poochho ya batao,You ask or tell something.,100.0,100.0
+rajasthan me kya dhanda krne jata h,What business is done in Rajasthan.,rajasthan mein kya dhanda karane jaata h,What business is done in Rajasthan.,100.0,100.0
+aap ko yahan aur kon kon mile,You will find someone here.,aap ko yahaan aur kon kaun mile,You will find someone here.,100.0,100.0
+sab thodi hote hai ek jese,Everyone is a little hot like that.,sab thodee hote hai ek jaise,Everyone is a little hot like that.,100.0,100.0
+hmmor ap kaise friend finder pe,How are you on friend finder?,hmmor aap kaise friend finder pe,How are you on friend finder?,100.0,100.0
+phir to tumhara pet hi dukhne lagega,Then your stomach will start to ache.,phir to tumhaara pet hee dukhne lagega,Then your stomach will start to ache.,100.0,100.0
+try kar lio tu agle pe,Try it again next time.,try kar lio too agale pe,Try it again next time.,100.0,100.0
+chal bhai better luck next time,"""Let's go, better luck next time.""",chal bhaee better luck next time,"""Let's go, better luck next time.""",100.0,100.0
+tab se vahi to koshish kr rha hun,I have been trying since then.,tab se vahee to koshish kar raha hoon,I have been trying since then.,100.0,100.0
+really mtlb u r so talented,You are so talented.,really matalab you are so talented,You are so talented.,100.0,100.0
+naam pta hone se tum kya kar loge,"""Knowing your name, what will you do?""",naam pata hone se tum kya kar loge,"""Knowing your name, what will you do?""",100.0,100.0
+bhai yahan ladkiyan kyun nahi milti,Why don't girls meet here?,bhaee yahaan ladakiyaan kyon nahin milatee,Why don't girls meet here?,100.0,100.0
+tumne photo ya video bheji hogi,You have sent a photo or video.,tumane photo ya video bhejee hogee,You have sent a photo or video.,100.0,100.0
+ek bada bhaii aur 2 badi sisters,One big brother and 2 big sisters.,ek bada bhaee aur 2 badee sisters,One big brother and 2 big sisters.,100.0,100.0
+dopahar me bhot kha li thi,"""Afternoon, I had eaten a lot.""",dopahar mein bahot kha lee thee,"""Afternoon, I had eaten a lot.""",100.0,100.0
+woh kisi bhi college se zyada hi sikhaega,He will learn much more from any college.,voh kisee bhee college se zyaada hee seekhega,He will learn much more from any college.,100.0,100.0
+jab uth jao tab msg kar dena,"When you get up, then send a message.",jab uth jao tab mesaage kar dena,"When you get up, then send a message.",100.0,100.0
+badi to nhi h 2 leke aaunga bas,"""I will bring two, it's not big.""",badee to nahin hai do leke aaoonga bas,"""I will bring two, it's not big.""",100.0,100.0
+now toh its raining n all here so,Now it's raining and all here so.,now toh its raining and all here so,Now it's raining and all here so.,100.0,100.0
+relax karne ka time bhi mil jaayega,You will also get time to relax.,relax karane ka time bhee mil jaega,You will also get time to relax.,100.0,100.0
+i ll fibd someone else jo ek grl ho,I will find someone else who is a girl.,i will find someone else jo ek girl ho,I will find someone else who is a girl.,100.0,100.0
+tera to complete ho gya hoga na,"Your task is already complete, isn't it?",tera to complete ho gaya hoga na,"Your task is already complete, isn't it?",100.0,100.0
+kis clg me study krti ho tm waise,Which college do you study in?,kis college mein study karatee ho tum vaise,Which college do you study in?,100.0,100.0
+ab tho party shuru hui hai yar,"The party has started now, my friend.",ab tho party shuroo huee hai yaar,"The party has started now, my friend.",100.0,100.0
+ek image hai man with hourse,There is an image of a man with a horse.,ek image hai man with horse,There is an image of a man with a horse.,100.0,100.0
+ye friend finder kaha se mila tumko,This friend finder said where you met.,ye friend finder kaha se mila tumako,This friend finder said where you met.,100.0,100.0
+ey dekh tere began kise kar ri hi mere sath,"""Hey, look what your friend is doing with me.""",ey dekh tere began kise kar ri hee mere saath,"""Hey, look what your friend is doing with me.""",100.0,100.0
+nhi aaya yaar mujhe bas kisi sujit kumar ka aaya hai,"No one has come, but I have received a message from someone named Sujit Kumar.",nahin aaya yaar mujhe bas kisee sujit kumar ka aaya hai,"No one has come, but I have received a message from someone named Sujit Kumar.",100.0,100.0
+gangs of wasseypur wala time gaya,The gangs of Wasseypur have gone by.,gangs of wasseypur vaala time gaya,The gangs of Wasseypur have gone by.,100.0,100.0
+she said she didnt fell the same what she felt before i dont love you anymore kehke she just left,"She said she didn't feel the same as she felt before, I don't love you anymore, she just left.",she said she didnt fell the same what she felt before i dont love you anymore kahake she just left,"She said she didn't feel the same as she felt before, I don't love you anymore because she just left.",87.25129388,89.3471269
+leki patna right time dikha ri hai,Lekin Patna is showing at the right time.,lekin patna right time dikha rahee hai,But Patna is showing at the right time.,86.33400214,88.59165502
+mere dharm pe maymay banao to maa chodke rakh dunga,"""If you make fun of my religion, I will leave you.""",mere dharm pe maymay banao toh maan chhodake rakh doonga,"""If you make fun of my religion, I will leave you alone.""",84.1526672,86.97936107
+mujhe neend na aaye chen naa aye naa jaane ab kya ho gya,"""I didn't sleep, I didn't eat, I don't know what has happened now.""",mujhe neend na aayein chain naa aaye naa jaane ab kyaa ho gaya,"""I didn't sleep, I didn't eat, I don't know what happened now.""",83.94327084,96.72875004
+mai first time kisi south indian se baat kr raha hu,"""I am talking to a South Indian for the first time.""",mein first time kisee south indian se baat kar raha hoon,I am talking to a South Indian for the first time.,83.85766789,98.94252796
+mai bhi architecture karna chahta tha pr ek mistake ki wajah se nahi karna paya,"""I also wanted to do architecture, but couldn't due to a mistake.""",main bhee architecture karana chaahata tha par ek mistake kee vajah se nahin karana paaya,"""I also wanted to do architecture, but I couldn't due to a mistake.""",83.20381765,93.69941781
+aaj to yaar mausam mast ho rakha hai yaha pe,"The Hinglish sentence is already in Standard English, so the translation is the same. 
+
+ ""Aaj to yaar mausam mast ho rakha hai yaha pe"" 
+
+ translates to: 
+ ""Today, the weather is great, isn't it?""",aaj to yaar mausam mast ho rakha hai yahaan pe,"The Hinglish sentence is already in Standard English, so the translation is the same. 
+
+ ""Aaj to yaar mausam mast ho rakha hai yahaan pe"" 
+
+ translates to: 
+ ""Today, the weather is great here.""",82.32683511,93.02656552
+agar jaag gaya to or bata dunga,"If it gets dark, I will tell you.",agar jaag gaya to aur bata doonga,"If it gets dark, I will tell you more.",81.76129039,84.77702734
+ek ladki ke sath hi hello mein baat kar rahe ho aur bolo ki main boring hoon,You are talking to a girl in the hello and say that I am boring.,ek ladakee ke saath hee hello mein baat kar rahe ho aur bolo kee main boring hoon,You are talking to a boy in the hello and say that I am boring.,81.53551038,87.64403177
+ya fir u cn send me your insta id,"Yes, then you can send me your Instagram ID.",ya phir you can send me your instagram identity,"Yes, then you can send me your Instagram identity.",80.70557275,80.00302935
+name se kya i know agar thu ladaka hai tho if i am guy you will end the chat if i am a girl u will continue chat isnt,"""Name se kya i know agar thu ladaka hai tho if i am guy you will end the chat if i am a girl u will continue chat isnt"" 
+
+ translates to: 
+""Name se kya i know agar thu ladaka hai tho if i am guy you will end the chat if i am a girl u will continue chat isnt""",name se kya i know agar too ladaka hai tho if i am guy you will end the chat if i am a girl you will continue chat isnt,"""Name se kya i know agar too ladka hai tho if i am guy you will end the chat if i am a girl you will continue chat isnt"" 
+
+ translates to: 
+""Name se kya i know agar too ladka hai tho if i am guy you will end the chat if i am a girl you will continue chat isnt""",80.63382088,88.83017687
+oh aise hi pyaar se bola kro n,"Oh, speak to me with such love.",oh aise hee pyaar se bolai karo n,"""Oh, speak to me with such love.""",80.07374029,93.32791964
+koi kisi ka real identity nhi janta,No one knows the real identity of anyone.,koi kisi ka real identity nahi janata,No one knows the real identity of anyone else.,79.56371662,88.77574402
+earlier when he meet mr i was in my shorts he thought i might be a poor and all later wheb he got to knoe whose son i am he made a move this time bhai ne attitude dikhayi aur nahi usey baat karna cahata hu,"Earlier when he met Mr, I was in my shorts, he thought I might be poor and all, later when he got to know whose son I am, he made a move. This time, bhai showed attitude and didn't want to talk to me.",earlier when he meet me i was in my shorts he thought i might be a poor and all later when he got to know whose son i am he made a move this time bhaee ne attitude dikhaee aur nahin use baat karana chaahata hu,"Earlier when he met me, I was in my shorts, he thought I might be poor and all. Later when he got to know whose son I am, he made a move. This time, Bhai showed attitude and didn't want to talk to him.",79.14162625,89.88977784
+but you didnt disclosed your identity maine toh bta di thi tmhe,"""But you didn't disclose your identity, I had told you.""",but you didnt disclosed your identity mainne toh bata dee thee tumhe,"""But you didn't disclose your identity, I told you.""",78.254229,92.45951663
+tum ja sakte ho nehi to mujhe bhi tumhare saath karne k man karega,"If you can't go, then I will also consider going with you.",tum ja sakate ho nahin to mujhe bhee tumhaare saath karane ka man karega,"If you can't go, then I will also consider staying with you.",78.254229,86.61216109
+aur kya tune lund lena hai,And what do you have to take a stick?,aur kya toone lund lena hai,And what do you have to take a testicle?,78.254229,76.85194288
+i am searching for job filhal jobless hu,"""I am searching for a job, I am currently jobless.""",i am searching for job philahaal jobless hoon,"""I am searching for a job, I am jobless.""",78.254229,86.37157382
+haan sab habsi mil rhe yaha,"Yes, everyone is getting together here.",haan sab habsi mil rahe yahaan,"""Yes, everyone is getting together here.""",77.88007831,95.15339053
+aur aaj ye mai first tym use krra hu,And today I am using this for the first time.,aur aaj ye maee first time use karra hu,"And today, I am using this for the first time.",77.72460244,90.10610316
+depend krta hai kaisa person haii,Depends on what kind of person he is.,depend karata hai kaisa person hai,It depends on what kind of person he is.,77.25505949,91.03458442
+lab period me jaake 3gp ke game latate hain launde,"During the lab period, boys are seen playing 3GP games.",laboratory period mein jaake 3gp ke game latate hai launde,"During the laboratory period, boys are seen playing 3GP games.",76.91605673,83.36217745
+meine to khichai smjh hi li thi but aapne confirm kra diya,"""I had understood it, but you confirmed it.""",mainne to khichaee samajh hee lee thee but aapane confirm kara diya,"""I had initially understood it, but you confirmed it.""",76.77331684,76.5323645
+mujhe aisi ladki se baat krni h na,I want to talk to that girl.,mujhe aisee ladakee se baat karanee h na,I don't want to talk to that girl.,76.7279646,79.25462666
+but everything was not done with my love else i had one night stand 8 times around tb everything was done,"""But everything was not done with my love, else I had one night stand 8 times around everything was done.""",but everything was not done with my love else i had one night stand eight times around tab everything was done,"""But everything was not done with my love, else I had one night stand eight times around Tab, everything was done.""",75.76838544,86.64594076
+sala omegle bhi aise hi h,"The given sentence is already in Standard English, so the translation is the same. 
+
+ Standard English translation: ""He is also on Omegle.""",sala omegle bhee aise hee h,"The given sentence is already in Standard English, so the translation is the same. 
+
+ Standard English translation: ""Hello Omegle, it's like that""",75.22066982,85.47907777
+thn just click kiya n got u in my second chance,Then just click and got you in my second chance.,then just click kiya and got you in my second chance,Then just click kiya and got you in my second chance.,74.26141118,85.43028339
+every person is beautiful in their own way aur tum toh upar se ladki ho,Every person is beautiful in their own way and you are a girl above all.,every person is beautiful in their own way aur tum toh oopar se ladakee ho,Every person is beautiful in their own way and you are a brave young man.,73.67565055,78.5935893
+kuch toh contact do tbhi toh baat krenge,"""Let's get in touch, then we can talk.""",kuchh toh contact do tabhee toh baat karenge,"""Let's get in touch and then we can talk.""",73.48889201,83.24860925
+ok bhai bye bye all the best,"""Okay, brother, goodbye, all the best.""",okay bhaee bye bye all the best,"""Okay, sister, goodbye, all the best.""",73.48889201,78.29890993
+kisi ke saath ek bar baat kro acha lgta hai instead talking to them daily,"It is better to talk to someone once in a while, rather than talking to them daily.",kisee ke saath ek baar baat karo aacha lagata hai instead talking to them daily,It is better to talk to someone once in a while instead of talking to them daily.,73.31765459,82.01267965
+abhi mere paas saare i ata snapchat id kisi ka bhi access nhi h,"""Right now, I have all i's on Snapchat, no one else has access to it.""",abhee mere paas saare i ata snapchat identity kisee ka bhee access nahin h,"""Currently, I have all i's on Snapchat, no one else has access to my identity.""",72.09604918,69.34103122
+jb mai shuru ho gya n fir dekhio kya ho jayega,When I started and then saw what would happen.,jab maee shuroo ho gaya n phir dekhio kya ho jaayega,When I started and then I saw what would happen.,71.0866789,90.66671679
+bhai mujhe apni kismat pe pura bharosa hai,"""I have complete faith in my destiny.""",bhaee mujhe apanee kismat pe poora bharosa hai,"""I have complete faith in my own destiny.""",71.0866789,84.30756512
+hmm sahi hai wese bhi pta nhi kitni companiya khul jaati hai har saal hamare yahan se,"""Hmm, it's true, I don't know how many companies open every year from here.""",hmm sahee hai vaise bhee pata nahin kitanee kampaniyaan khul jaatee hai har saal hamaare yahaan se,"""Hmm, it's true, I don't know how many companies are opening every year here.""",70.94214006,79.19947404
+are babe bina pic k kaise suru karungi,"How will I start without a picture, babe?",are babe bina picture ke kaise suru karungee,"How will we start without a picture, babe?",70.71067812,86.36902041
+main reliance refinery me job karta hu jamnagar,"""I work at the Reliance Refinery in Jamnagar.""",main reliance refinery mein job karata hu jamnagar,"""I work at the Reliance refinery in Jamnagar.""",70.16879391,90.17012454
+video dekh raha tha n aapke msg ka wait,"""Watching a video, waiting for your message.""",video dekh raha tha and aapake message ka wait,"""Watching a video and waiting for your message.""",70.16879391,86.38563451
+hindi bhi nai bol paoge to kya hi bologe,"If you can also speak Hindi, then what will you speak?",hindi bhee nahin bol paenge to kya hee bologe,"If you don't speak Hindi, then what will you speak?",70.16035864,80.76654357
+i mean old school frnd thi 23 week baat hui,I mean old school friend this 23 week conversation happened.,i mean old school friend thi 23 week baat huee,I mean old school friend this 23 week baat hui.,69.89307623,75.00875627
+ye javani hai diwani wala bol do,"This is the Standard English translation of the given Hinglish sentence:
+
+""This is a crazy youth, speak up.""",ye javaanee hai deevaanee vaala bol do,"This is the Standard English translation of the given Hinglish sentence:
+
+""This is a Javaanee, a devil's, talk.""",68.3917824,76.20231159
+jao apni smartness apni gaand me daal lo,"""Go and put your smartness in your mouth.""",jao apanee smartness apanee gaand mein daal lo,"""Go and put your smartness in your own pocket.""",67.7470203,73.55652809
+meh tu india me he hu,I am in India.,meh to india main hee hu,"""I am in India.""",67.0320046,83.70116191
+baby pls na talk to me anything,"Baby, please talk to me about anything.",baby please naa talk to me anything,"Baby, please don't talk to me about anything.",66.90484409,80.86769444
+tujhe dekhna hai ya yahi bakchodi karna hai,You have to see or is this just a nonsense to do.,tujhe dekhana hai ya yahee bakchodi karana hai,You have to see or is this just a joke.,66.52049901,78.82620748
+tumne jis tarha apna name bataya isliye,You have mentioned your name in the same way.,tumane jis tarah apana name bataaya isalie,You pronounced your name in the same way.,66.06328636,68.6499153
+haso mat u shuld knw it pagaal,"Don't laugh, you should know it is foolish.",haso mat you should know it paagal,"Don't laugh, you should know it, crazy.",66.06328636,75.98498183
+mera hi pic hai sunglasses pehene hai,"""My own picture is wearing sunglasses.""",mera hee picture hai sunglasses pahane hai,"""My picture is wearing sunglasses.""",66.06328636,90.82117796
+kya hua mere se baat karne main koi problem hain,Is there any problem in talking to me?,kya hua mere se baat karane main koee problaim hain,Is there a problem in talking to me?,66.06328636,88.76996684
+chat m tum isse khada kr do,"""Chat me tum isse khada kar do.""",chat m tum isase khada kar do,"""Chat me tum isase khada kar do.""",65.80370065,85.85400689
+but yaha pics share nahi kar sakte,"""But you can't share these pictures here.""",but yahaan pictures share nahin kar sakate,"""But you can't share pictures here.""",65.80370065,90.64017719
+raat ko milo muje 11 bje i talk u later,"""Meet me at 11 pm tonight, I'll talk to you later.""",raat ko milo mujhe gyaaraa baje i talk you later,"""Meet me at midnight, I'll talk to you later.""",64.75445426,83.27182634
+mujhe b ab yahi lag raha,I am feeling this way again.,mujhe b ab yahee lag raha,I am feeling this way now.,64.34588842,78.08551143
+mujhe pata tha tum ladke ho,I knew you were a boy.,mujhe pata tha tum ladake ho,I knew you were a lad.,64.34588842,73.00204697
+kabi dekha h kya kisi mard ka,Have you ever seen a man?,kabhee dekha h kya kisee mard ka,Have you ever seen a man like that?,63.19145619,69.51784044
+maine bola tha na i am very straight,"""I had said that I am very straightforward.""",mainne bolai tha na i am very straight,"""I told you that I am very straightforward.""",63.15552372,75.66316006
+nhi toh bas ye batao protected tweets kaise dekh sakte hai,If you can't then just tell how to see protected tweets.,nahin to bas ye batao protected tweets kaise dekh sakate hai,"If not, just tell how to see protected tweets.",63.15552372,82.00859756
+yeh kis tarah ki naam hai yaar,"This is what the sentence translates to in Standard English: 
+
+""What kind of name is this?""",ye kis tarah kee naam hai yaar,"This is what the sentence translates to in Standard English: 
+
+""What is the name of this, anyway?""",62.9095684,77.37955998
+bt phr pic to dogi na,But then the picture is not done.,but phir picture to dogee na,But then the picture is not of Dogee.,62.40195442,74.66724197
+mai b apne ghr me sabse chhota hu,I am the smallest in my family.,main b apane ghar mein sabase chhota hoon,I am the smallest in my own house.,62.40195442,64.76153293
+musical line pe jana h mujhe lekin family pressure,I want to follow my musical line but there is family pressure.,musical line pe jaana h mujhe lekin family pressure,I want to go on a musical line but there is family pressure.,62.07106844,82.95370706
+messenger pe kya koi humara account dusre device se khol skta hai,Can anyone access our account on messenger from another device?,messenger pe kya koee hamaara account doosare device se khol sakata hai,"""Can anyone open our account on messenger from another device?""",61.85985276,83.6754233
+haan mai to kb se krna chahta hu,"Yes, I have been wanting to do it since KB.",haan main to kab se karana chaahata hu,"Yes, I have been wanting to do it for a long time.",61.73028692,67.87358531
+koi nhi bhagwan ne janam diya hai toh wo kuch aacha hi karega,"If God has given birth to someone, then he will do something good.",koee nahin bhagavaan ne janam diya hai toh voh kuchh achchha hee karega,"If God has not given birth to anyone, then he will do something good.",61.60362086,80.10950185
+but even then yr real identity toh connect kr hi sakte issue lage toh block kr dena,"""But even then, you can connect with your real identity, if there's an issue, block it.""",but even then yaar real identity toh connect kar hee sakate issue lage toh block kar dena,"""But even then, yaar, real identity can be connected, if there's an issue, block it.""",61.39776197,74.01490522
+rajasthan me b punjabi rehte h,There are Punjabis living in Rajasthan.,rajasthan mein bhee punjabi rahate h,There are also Punjabis living in Rajasthan.,61.29752414,83.29073984
+yaar ec me bhi gals hoti hai,"There are also girls in EC, yaar.",yaar ec mein bhee girls hotee hai,There are also girls in EC.,61.04735836,90.90545783
+mujhe hindi english bengali bolna likhna parhna aata,"I can speak, write, and read Hindi, English, and Bengali.",mujhe hindi english bengali bolana likhana padhana aata,"I can speak, write and read Hindi, English, Bengali.",61.04735836,85.93925251
+confirm nai hota to nai aati nai,"If it is confirmed, then it will come.",confirm nai hota to naee aatee nai,"If it is confirmed, then it is not new.",59.77653346,70.99511939
+agar accept karna chaho to ok,"If you want to accept, then okay.",agar accept karana chaaho toh okay,If you want to accept then okay.,59.69491792,88.02404396
+apne baare bhi to kuch btao yr,"""Tell me something about yourself.""",apane baare bhee to kuchh batao yaar,"""Tell me something about yourself, please.""",59.59429411,79.03694014
+line kyun repeat kar raha kuch sikhaya nahi tere baap ne,The line is repeating because you haven't been taught anything by your father.,line kyon repeat kar raha kuchh sikhaaya nahin tere baap ne,"Why is the line repeating, you haven't been taught anything by your father.",59.59334547,79.99584168
+rough batchelor life mast hai yaar,"The rough bachelor life is great, my friend.",rough bachelor life mast hai yaar,"The rough bachelor life is very exciting, my friend.",59.54165059,68.65590805
+ab toh jyada dekhne ka man kar raha h,Now I am thinking of looking more.,ab toh jyaada dekhane ka man kar raha h,Now I am thinking of watching more.,59.46035575,71.70073568
+ye mat karo wo mat karo,"Don't do that, don't do that.",ye mat karo vo mat karo,"Don't do this, don't do that.",59.46035575,78.29829019
+ok no problem i can wait vo to tumne kaha n i can give u everything i know so i thought u also know ur number so i aksed,"""Okay, no problem, I can wait. You said so, I can give you everything I know. So, I thought you also knew your number, that's why I asked.""",okay no problem i can wait vo to tumane kaha na i can give you everything i know so i thought you also know your number so i aksed,"""Okay no problem, I can wait, you told me not to, I can give you everything I know, so I thought you also know your number, that's why I asked.""",59.28742026,76.87438393
+jab free hoge tab baja lenge,"When they are free, we will take the money.",jab free honge tab baja lenge,"When they are free, we will buy.",59.00468726,78.79697977
+maine nhi bola mai khush hu,"""I didn't say anything, I am happy.""",mainne nahin bola mein khush hu,"""I didn't speak, I am happy.""",58.77283725,65.97868402
+accha jaate jaate apna naam to bataye ja,"As you travel, do tell your name.",achchha jaate jaate apana naam to bata ja,"While traveling, do tell your name.",58.73949095,62.64226082
+bhot kam change hue ho aap aap 2012 se abhi tak,You have seen very little change since 2012.,bahut kam change hue ho aap aap 2012 se abhee tak,There has been very little change since 2012.,58.73949095,77.22882458
+chl tu jo bhi hai main ab gaali nhi dunga,"""Whatever you are, I won't insult you now.""",chal too jo bhee hai main ab gaalee nahin doonga,"""Whatever you are, I won't argue with you.""",58.5905937,64.18528547
+mai tumhe ulta letaa kar tumahre upar late jata hoon,"""I am going to let you know that I am late on your account.""",main tumhe ulta lita kar tumhaare oopar let jaata hoon,"""I am going to let you know that I have been deceived by you.""",58.56596027,55.40321553
+or wese bhi kya kar apni rudeness to khandani he na,Or what else can you do with your rudeness to the family?,aur vaise bhee kya kar apanee rudeness to khaanadaanee he naa,"And what else can you do with your rudeness to the Khandaanee, he naa.",58.44623093,66.23394247
+tumhari chekhein na nikali to naam badal dunga,"If you don't check me, I will change my name.",tumhaaree cheekhen na nikalee to naam badal doonga,"If you don't take my cheeks, I will change my name.",58.33510584,67.51064199
+itna bhi kya sochana nahi yo nahi friends hi na,"""It's not even worth thinking about, no friends.""",itana bhee kya sochana nahin yo nahin friends hai na,"""It's not even worth thinking about, you're not friends anyway.""",58.11850816,67.89695808
+mard k naam pe dhabba hai,The name of a man is a tavern.,mard ka naam pe dhabba hai,The name of a man is like a signboard.,56.48198098,51.16765255
+phir kal mujhe apko waps bhi krna wadega na,"""Then tomorrow, I will have to go back to you again.""",phir kal mujhe aapako vaapas bhee karana padega na,"""Then tomorrow, I will have to return it to you.""",56.0790024,67.40888422
+yaha pic send ho hi nhi rha h,This picture is not being sent.,yahaan picture send ho hee nahin raha hai,The picture is not being sent here.,55.78002861,73.67300065
+mujhe v sb aise hi poochte h,You asked me all these things.,mujhe v sab aise hee poochhate h,You keep asking me all these things.,55.78002861,62.76299463
+kisi aur se baat kar rahe ho kya,Are you talking to someone else?,kisee aur se baat kar rahee ho kya,Are you talking to someone or something?,55.78002861,66.20602188
+tum apni btao mai request send krti hu,"You tell me, I am sending a request.",tum apanee batao maee request send karatee hu,"You send me a message, I am sending a request.",55.70438815,60.42091131
+ni twinkle khanna ka twitter account ka name hai ye,This is the name of Twinkle Khanna's Twitter account.,nahin twinkle khanna ka twitter account ka name hai ye,The name of Twinkle Khanna's Twitter account is this.,55.55238068,87.94129611
+bohot durr se ho yaar almost foreigner,"""Bohot durr se ho yaar almost foreigner"" translates to ""He is very far, almost a foreigner.""",bahut door se ho yaar almost foreigner,"""bahut door se ho yaar almost foreigner"" translates to ""You are very far, you are almost a foreigner.""",54.43560996,71.73753897
+mai delhi me rhta hoon or tu,I am living in Delhi and you.,maee delhi mein rahata hoon aur too,I live in Delhi and you.,54.10822691,72.22352369
+but sab gande log dikhre hai,But all the dirty people are visible.,but sab gande log dikhate hai,But all the dirty people look dirty.,54.10822691,65.24355096
+bass tere jesa hi londa hu,You are just like a big fool.,bas tere jaisa hee londa hu,You are just like a lion.,54.10822691,72.01996538
+sone ke phle ek bar dekh lena,See it once before sunrise.,sone ke pahale ek baar dekh lena,See it once before dawn.,53.72849659,70.40174606
+tum pehle bhi leave kr gai thi,You had already left before.,tum pahale bhee leave kar gae thee,You had already left.,53.72849659,87.57061448
+phirrr to mera nikal hua naam hi sahi hai,Then my name that has come out is indeed right.,phirarar to mera nikal hua naam hee sahee hai,The name that has come out of me is indeed right.,53.66551979,78.51337132
+exams over ho to na enjoy hoga har mnth to exams hote h i have 1 semester exans 2 mid term nd 2 internals,"Exams are over, I won't be able to enjoy, I have exams every month, I have 1 semester exam, 2 mid-term exams, and 2 internals.",exams over ho to naa enjoy hoga har month to exams hote h i have 1 semester exams 2 mid term and 2 internals,"Exams are over, I won't be able to enjoy every month as exams keep happening, I have 1 semester exams, 2 mid terms and 2 internals.",53.47484027,72.50737261
+ohhh aisa mere baby fr subha mammi s kya bolungi,"""Oh, what should I say to my baby in the morning, mom?""",oh aisa mere baby phar subah mammee sa kya boloongee,"""Oh, what should I tell my baby in the morning?""",53.12583872,76.08354793
+isme jis pe apan baat kar rhe hai,The person with whom I am having a conversation.,isamen jis pe apan baat kar rahe hai,The person with whom we are having a conversation.,52.53819789,82.01597041
+mujhe nhi krni tere se baat,I don't have to talk to you.,mujhe nahin karanee tere se baat,I don't know how to talk to you.,52.47357978,59.18053903
+humara dec 2nd week tak khatam ho jata tha,"""Our December would end by the second week.""",hamaara december second week tak khatm ho jaata tha,Our December used to end by the second week.,51.93071779,75.24065517
+mujhe uss s baat nhi krna or he baar ussi s connect ho jata h,"""I don't want to talk to him about that, and he keeps connecting with me about it.""",mujhe us se baat nahin karana aur he baar usee se connect ho jaata h,I don't want to talk to him and he keeps connecting with me through that.,51.86653964,78.08307647
+kuch kaam se aaya tha baahar,He had come out from some work.,kuchh kaam se aaya tha baahar,Came out from some work.,51.6973154,84.44474528
+ab pata ni kya likha hua hai,It is already known what has been written.,ab pata naee kya likha hua hai,It is unclear what has been written.,51.3345048,66.54927964
+aaj to seating me aa rahe ho aap,You are coming to sit with me today.,aaj to seating mein aa rahe ho aap,You are coming to sit today.,51.3345048,82.22177964
+meko 1 hour lgta hai vaishali pahuchne mei,It takes about 1 hour to reach Vaishali.,merako ek hour lagata hai vaishali pahunchane mein,It takes me an hour to reach Vaishali.,51.3345048,76.22032471
+aur tab hi packages decid ho jaate hain,And then packages are decided.,aur tab hee packages decide ho jaate hain,And then those packages are decided.,51.15078116,75.88532994
+aur tumhara break up hua hai toh bura lga bhot islie baat krne lga,"And if you have broken up, it feels bad, that's why I started talking about it.",aur tumhara break up hua hai toh bura laga bhot isalie baat karane laga,"And if you have broken up, it feels really bad to talk about it.",50.89175115,67.44096742
+help toh friends bhi kar dete hai bure wakt me toh dost me aur isme kya fark reh gaya,"""Help, friends also do, in bad times, what's the difference between friends?""",help toh friends bhee kar dete hai bure vakt mein toh dost mein aur isamen kya phark rah gaya,"""Even friends help in bad times, what's the difference between friends and this?""",50.85991394,74.67412177
+tum batao tumhare jaagne ka kya kaarna h,You tell what is the reason of your going.,tum batao tumhaare jaagane ka kya karana h,You tell what is the reason for your waking up.,50.2658727,64.77987219
+pata ni tha mujhe ms superwoman,I knew I was a superwoman.,pata na tha mujhe mis superwoman,I already knew that I was a superwoman.,50.25431542,55.61256391
+mere hissab se friends ko miss karne me koi problem ni h,There is no problem in missing friends according to my calculation.,mere hisaab se friends ko miss karane mein koee problem nahin h,"According to my calculation, there is no problem in missing friends.",50.16513759,88.7895333
+kisi par bhi waste ni kar raha superwoman,Superwoman is not wasting time on anyone.,kisee par bhee waste nahin kar raha superwoman,Superwoman is not wasting it on anyone.,50.0,84.78477252
+wanna see but del kr dena,I want to see but delay it.,wanna see but delete kara dena,I want to see but delete it afterwards.,49.62644777,52.07470336
+office ka rasta to yaad hai na,"The road to the office is remembered, isn't it?",office ka raasta to yaad hai na,"The office route is remembered, isn't it?",49.61683,79.03060286
+aur life smooth hoti ya rough,And life becomes smooth or rough.,aur life smooth hotee ya rough,And life is smooth or rough.,48.89230224,78.3020194
+acha friends to dekha hi hoga,Good friends must have seen it.,achchha friends to dekha hee hoga,Good friends will have seen it.,48.89230224,71.65997046
+are love nai lust ke liaa bol rahi hoon pagal,"I am speaking of love and lust, I am crazy.",are love nahin lust ke lie bol rahee hoon paagal,"I am talking about love not lust, I am crazy.",48.32697831,48.94743887
+jab jab ye emoji use hote hai na to tumhara thoda temp high ho jaata hai,"When you use this emoji, it tends to raise your temperature a bit.",jab jab ye emoji use hote hai na to tumhaara thoda temperature high ho jaata hai,"When you use this emoji, your temperature tends to rise a bit.",48.10977291,80.68191838
+agar koi topic nai hai to kya baat karu,"If there is no new topic, what should I talk about?",agar koee topik nai hai to kya baat karoo,"If there is a new topic, what should we talk about?",47.58733096,78.78485959
+tab tak whats app chat karnaaa n mazze lenaaa,"Until then, let's have a WhatsApp chat and have some fun.",tab tak whats application chat kaana n maze lena,"Until then, let's chat on the WhatsApp application and have some fun.",47.16381285,61.21118121
+humlog ka network kuch nhi h racket thodi chala rhe hain dhanda h humara,"""We have a network, it's not much, some people are running a racket, it's a bit of a scam.""",hamalog ka network kuchh nahin h racket thodee chala rahe hain dhanda h hamaara,"The network of hamalog is not much, some people are running a racket, it's a business of ours.",47.02796341,64.2732502
+mujhe ek mili fir mai khana khane gaya beechme toh chod di,"""I got a little angry and then I went to eat, but I was left in the middle.""",mujhe ek milee phir main khaana khaane gaya beechame toh chhod dee,"""I met a girl and then I went to eat, she left me in the middle.""",46.83624652,59.71739662
+meri sb se phli hobby hai,"""My first hobby is with you.""",meree sab se pahalee hobby hai,"""My first hobby is""",46.71379777,83.54275521
+waise maine sirf no hi maange hai,"Actually, I have only asked for no.",vaise mainne sirph number hee maange hai,I have only asked for the number.,46.71379777,60.4682159
+bhai hum apney haat se khus hai pichley 2 magino se,We are happy from our shop for the last 2 months.,bhaee ham apane haat se khush hai pichhale do mahino se,We are happy from our market for the last two months.,46.59538415,66.71275004
+acha me toh computer science wali hun,I am a computer science student.,achchha main toh computer science vaalee hoon,"""I am actually a computer science student.""",46.06369751,72.05726762
+bolna see am not like other guys that propose karke torture karu you dont like me and i respect it be happy,"""I don't like proposing like other guys, it's torture for you, you don't like me and I respect that, be happy.""",bolana see am not like other guys that propose karake torture karoo you dont like me and i respect it be happy,"""I am not like other guys that propose, you don't like me and I respect it, be happy.""",45.85353564,70.20906381
+usme dikhaya to socha ek bar try karti hote does it work,"If they show me, I thought I would try it once, does it work?",usame dikhaaya to socha ek baar try karatee hote does it work,"If you show me, I thought that once you try, does it work?",45.72082892,61.60812379
+naa tu tera baap jo mein hoon,You are my father who I am.,na too tera baap jo main hoon,I am not your father who I am.,45.62272071,57.08674404
+me bataunga to tu vishwas nhi karenga,"If I tell you, you won't believe.",main bataoonga to too vishvaas nahin karega,"""I will tell you, you won't believe it.""",45.22723476,70.91334892
+chalo bahi better luck next time,"Let's go, friend, better luck next time.",chalo bahee better luck next time,Let's go better luck next time.,45.18010018,83.12769257
+thodi der baad baat karta hu,I will talk to you in a little while.,thodee der baad baat karata hu,We will talk in a little while.,45.18010018,76.58930783
+haan sahi hai but jahan tum galt nahi ho still sun rhe ho gali to galt hai,"""Yes, it is right, but even if you are not wrong, you are still listening to an insult, if you are wrong, then it is wrong.""",haan sahee hai but jahaan tum galat nahin ho still sun rahe ho galee to galat hai,"""Yes, it is right, but where you are not wrong, still you are listening to the wrong one, it is wrong.""",45.06371993,67.56968401
+yar qualification ke hisab se karungi job,"According to my qualification, I will do the job.",yaar qualification ke hisaab se karungee job,"According to qualification, we will do the job.",44.97332084,80.45065356
+bs sab badiya aapka name kya h,What is your name?,bas sab badhiya aapaka name kya h,"Everyone, what is your name?",44.8270032,58.08037111
+bc jhoot to nhi bol rha na,He is not lying.,busy jhoot to nahin bol raha na,The busy person is not lying.,44.8270032,44.39253878
+like u r addicted to weed i am almst adicted to porn,"You are addicted to weed, I am almost addicted to porn.",like you are addicted to weed i am almost addicted to porn,"""I am almost addicted to porn, just like you are addicted to weed.""",44.50022701,73.75163628
+esa nai h ye sirf chetan bhagat ne afwah failae h,"This is what the sentence translates to in Standard English: 
+
+""This is not true, it's just a failure of Chetan Bhagat's prediction.""",aisa nai h ye sirph chetan bhagat ne aphavaah phailae h,"This is what the sentence translates to in Standard English: 
+
+""Aisa nai hai ye sirf Chetan Bhagat ne aphavaah phailae hai.""",44.28500143,63.6616794
+ab to bhot jaldi reply kar diya,Now the reply was given very quickly.,ab toh bahut jaldee reply kar diya,Now the reply has been given very quickly.,44.12484513,73.6606876
+ham hamesha waha jaana chat the,We always used to go there.,ham hamesha vah jaana chaahte the,They always wanted to go there.,43.47208719,57.11593385
+pr mumbai me rehke kaam krta hoon,I live and work in Mumbai.,phir mumbai mein rahake kaam karata hoon,I then work in Mumbai.,43.47208719,67.51040094
+gf nahi gd mrng galti se type ho gaya,"The girlfriend is not good in the morning, due to a mistake, it has become a type.",girlfriend nahin good morning galatee se type ho gaya,"The girlfriend is not good, it has become a type of morning galatee.",43.31987759,71.45484027
+to naam ms gumnam diana hi rahega,The name will remain Ms. Gumnam Diana.,to naam mis gumnam diana hee rahega,The name will remain Gumnam Diana.,43.16700107,88.11588764
+maa ke pet se toh har koi hai,Everyone has a mother.,maan ke pet se to har koee hai,Everyone has a stomach.,42.72870064,58.67544071
+aj hi baat kar rha tha earthquake ki,He was just talking about the earthquake.,aaj hee baat kar raha tha earthquake kee,He was talking about the earthquake today.,42.72870064,76.15504141
+kya yaar koi ladki nhi h,Is there any girl?,kya yaar koee ladakee nahin h,Is there any boy?,42.72870064,64.48358051
+aur tujhe ladki se baat karni hai ki ladke se,And you have to talk to the girl because of the boy.,aur tujhe ladakee se baat karanee hai kee ladake se,"And you have to talk to the boy, you have to talk to the boy.",42.51742115,55.07236632
+yarr dekh jab tera maza pura ho jaye ga tab tu bye bol degi aisa mat kar plzzzz yarr like can we chat latter on where u want tum jab bole gi tab karunga bas plzzzz,"""Hey, when your fun is fully enjoyed, you will say goodbye, don't do that, please. Like, can we chat later on, wherever you want, you will say when you are ready, I will do it, please.""",yaar dekh jab tera maza poora ho jaaye gae tab too byai bol degee aisa mat kar please yaar like can we chat later on where you want tum jab bole gaee tab karoonga bas please,"""Friend, when your fun is completely fulfilled, then you will say goodbye, please don't do that, like can we chat later on where you want, when you say, I will do it, just please.""",42.34798461,61.71158421
+is pe ek shayri yaad aa gai,A poem has come to mind.,is pe ek shaayaree yaad aa gaee,A memory of a joke has come to mind.,41.91742491,51.46792376
+ha yrr subha s baitha hu m bhi,"I am sitting in the morning, you are also sitting.",ha yaar subah s baitha hoon m bhee,"""Hey friend, I am sitting in the morning, I am also sitting.""",41.79892984,66.84122186
+kya pata kb gayab ho jao tum,"What do you know, are you going to disappear?",kya pata kab gaayab ho jao tum,"What do you know, when will you disappear?",41.72261449,61.65860347
+ohhh chl ab bata bhi de itna bhi bura nahi hu me,"""Oh, let me tell you, it's not that bad, I'm not that bad either.""",oh chal ab bata bhee de itana bhee bura nahin hoon main,"""Oh, let's go now, I'm not that bad either.""",41.54794557,68.61725468
+aur saale laundiyo k chakkar me chat krte hai,And those foolish women are chatting in the circle.,aur saale laundiyo ke chakkar mein chat karate hai,And those foolish women are being fooled.,41.11336169,65.09193804
+ab insaan ka bachaa banke soja,"From now on, a human being is born.",ab insaan ka bacha baanke soja,"From now on, a human's child will sleep.",41.11336169,48.18490216
+usme already logged in batata haii,The user is already logged in.,usame already logged in bataata hai,You are already logged in.,41.11336169,69.13821868
+tera baap bol rha hu randi k bacche,Your father is talking nonsense.,tera baap bol raha hu randi ke bachche,Your father is talking nonsense about a prostitute's child.,40.83056064,56.1066795
+strangers ab kabhi na rhenge hmm abb toh tm itne close hoge ki kya dassu bass intezaar kariyo mere msg ka duari na khoj liyo,"Strangers will never understand, hmm, now you will be so close that what can I say, just wait for my message.",strangers ab kabhee na rahenge ham abb toh tm itane close honge kee kya dassu bass intazaar kariyo mere message ka duari na khoj liyo,"Strangers will never stay with us, you will be so close to me, what can I say, just be patient with my message.",40.379261,64.87083231
+haa padhai ka kharcha ghr waale nhi denge or hum padhai chor nhi sakte jab tak koi accha job na mile or ghr ka bhi dekh rekh karna padta hai jaise electric bills or extra kuch,"We cannot afford the expenses of the house, the parents won't give us money, we can't leave our studies until we get a good job, and we also have to take care of the house expenses like electricity bills.",haan padhaee ka kharcha ghar vaale nahin denge aur ham padhaee chor nahin sakate jab tak koee achchha job na mile aur ghar ka bhee dekh rekh karana padata hai jaise electric bills aur extra kuchh,"""Yes, the owner of the house will not give money for studies and we cannot afford to steal studies until we get a good job and also have to take care of the house expenses like electric bills and other things.""",40.11694481,63.75354012
+kse blv kr lu m ap p k aap ache insaan ho,"You are a good person, you are a good human being.",kase believe kar loo me aap pe kee aap ache insaan ho,"Believe me, you are a good person.",39.55332536,58.13462046
+bahi tu ladka hai m janta hu ladki aise baat nhi krti,"You know he is a boy, I know a girl doesn't talk like that.",bhaii tu ldka hai m jaanata hu ldki aisein baat nahin kartii,"You are a boy, I know, girls don't talk like that.",39.37555311,63.03295718
+mere liye to h na and every girl is beautiful in her own way yr,"""For me, there is no 'and' every girl is beautiful in her own way.""",mere lie to hai na and every girl is beautiful in her own way yaar,"""My lie is that there is no such thing and every girl is beautiful in her own way, yaar.""",39.16690934,56.88695018
+hum jaise logo ke kaarn hi in sab logo ka dhandha chl rha hai,"""We are like those people, that's why this business is going on with all these people.""",ham jaise logon ke kaaran hee in sab logon ka dhandha chal raha hai,"""Because of people like us, this business is going on for all these people.""",38.99249816,63.58571785
+okay jab tak battery hai tab tak batey chalengi,"The given Hinglish sentence translates to Standard English as: ""Okay, as long as the battery is there, the conversation will continue.""",okay jab tak battery hai tab tak baaten chalengee,"""Okay, as long as the battery lasts, our conversation will continue.""",38.95769265,69.01005473
+do chaar number laane se koi brilliant ni bnta yr,"""Four numbers are not going to make anyone brilliant.""",do chaar number laane se koee brilliant naee banata yr,"""Four numbers are not made brilliant by anyone.""",38.82726778,69.05240942
+roz chudne ke baad bhi app par kya kar rahe,"After a dirty day, what are you doing on the app?",roz chhodane ke baad bhee application par kya kar rahe,"""Even after leaving the job, what are you doing on the application?""",38.61150091,46.9183213
+koi ghr nhi aa rha me tere just esse hi pucha hai,"No one is coming to my house, I have just asked you these questions.",koee ghar nahin aa raha mein tere just aise hee poochha hai,"No one is coming to your house, I just asked you like that.",38.50322887,61.28010641
+yhi usul le ke jee rhe hain,These are the basic principles that are still being followed.,yahee usool le ke jee rahee hain,These are the basic principles they are living by.,38.16330911,67.8919755
+kya tum mujhe shayad koi aur samaj rahe ho,Do you think I might be misunderstanding something else?,kya tum mujhe shaayad koee aur samaj rahe ho,Do you think I am understanding something else?,37.99178428,84.57931312
+poo mere bhi khoob saare frnds haii,I have many close friends.,poo mere bhee khoob saare friends hee,I have many good friends.,37.99178428,63.80796549
+mera nam udai tata hein mera taoji ki nam ratan tata heinnam to shayed aapne sunahi hoogaso mujko paise deneki koi jarurat nehi,"""My name is Uday Tata, my son's name is Ratan Tata, perhaps you have heard of us, we don't need any money.""",mera naam udaee taata hain mera taoojee kee naam ratan tata hainnaam to shayed aapane sunahi hogaso mujhako paise denekee koee jarurat nahin,"""My name is Udaee Taata, my surname is Ratan Taata, perhaps you have heard of it, I don't need any money to give.""",37.9518128,70.96037083
+sheet 2 ke bagal me ek sheet add ho jaega,A sheet will be added to the back of sheet 2.,sheet two ke bagal mein ek sheet add ho jaega,A sheet will be added in front of sheet two.,37.70063805,60.46378155
+mai bhi unme se ek hoon,I am also one of them.,maee bhee uname se ek hoon,I am also one with the username.,37.68499164,39.7927723
+hota to chicken ka hi hai na,If it's hot then it's chicken.,hota toh chicken ka hee hai na,"If there is, then it's chicken.",37.68499164,62.25994067
+aur jispe try karo usspe puri duniya ka crush hota hai,And whoever tries to have a crush on the whole world.,aur jisape try karo usaspee pooree duniya ka crush hota hai,And whoever tries to crush it is the crush of the whole world.,36.96446398,64.35287489
+sab ladke hi kya ladki ek bhi nhi,"All boys are what, a girl is not even one.",sab ladake hee kya ladakee ek bhee nahin,"All the boys are what, a boy is also not.",36.7205627,45.65863471
+chal pehle sikh ke aa bete abhi bacha hai tu is khel me,"""Come first, learn and then participate in this game, you are still a child.""",chal pahale sikh ke aa bete abhee bacha hai too is khel mein,"""Come first, learn and then play, the child is still young.""",36.6588273,59.07671672
+follow tak ka option ni aa raha,The option is not coming.,follow tak ka option nahin aa raha,The option of follow tak is not coming.,36.65113626,58.05882659
+mere pass no nhi nhi hai toh kaha se karu,"""I don't have a number, so where do I go?""",mere paas no nahin nahin hai toh kaha se karoo,"If I don't have any money, then where do I go?",36.61926363,56.20136589
+night jyada better hai uske liye,"""Night is better for him.""",night jyaada better hai usake lie,The night is much better for him.,36.55552229,58.82847951
+hmaare gujarat me to hoti hai baaris,It is commonly found in our Gujarat.,hamaare gujarat mein to hotee hai baarish,It rains in our Gujarat.,36.55552229,58.08427578
+phone pe baat kar rai thi,The conversation was going on the phone.,phone pe baat kar rahee thee,She was talking on the phone.,36.55552229,55.852699
+tum kya hijde dhund rhe ho,You are what you seem to be.,tum kya hijde dhund rahe ho,You are what you are looking for.,36.55552229,46.31117026
+munda up de najaiz hathiyaar warga,"The given Hinglish sentence translates to Standard English as: 
+
+""Munda up de najaiz hathiyaar warga"" 
+
+ translates to: 
+
+""Uneducated people with unnecessary weapons""",munda up de naajaiz hathiyaar warga,"The given Hinglish sentence translates to Standard English as: 
+
+""foolish fellow, don't show your foolish weapon""",36.41410562,58.4275937
+yaar kasam se tum waisi to lagtii hi ni ho jaisi bata rahi thi,"""Friend, I swear to you that it wasn't like that, as I was telling you.""",yaar kasam se tum vaisee to lagatee hee naee ho jaisee bata rahee thee,"Friend, I swear to you, you are not going to be like that, as you were telling.",36.40995695,51.20361507
+aahh point hai apka homour sense aacha hai ji,"There is a point, your sense of humour is good, sir.",aahh point hai aapaka humour sense aacha hai jee,"Your sense of humour is good, yes.",36.36227047,75.06971814
+ha mera bhi itna achi nahi hain,My English is not that good either.,hai mera bhee itana achchha nahin hai,It is not that good for me either.,36.28241435,59.57836766
+meri real hi hai profile m check krlo same hi hai,"""My real profile is, please check it, it's the same.""",meree real hee hai profile m check karalo same hee hai,"""My real profile is this, please check.""",36.15855225,77.5964478
+abhi hamara mood acha nai hai ap kl baat kriyega,"Our mood is good now, we will do what is right for you.",abhee hamaara mood aacha nai hai aap kal baat kariyega,"Our mood is good now, you will talk about it tomorrow.",35.83129188,46.18640673
+itna jyada gussa bhi achha ni h,It's not good to get that much angry.,itana jyaada gussa bhee achchha nahin h,It's not good to be excessively angry.,35.49481056,48.63864952
+aap se baaat aur aapke reply ka intezaar,"""Waiting for your response and your conversation.""",aap se baat aur aapke reply ka intazaar,"""Waiting for your conversation and your reply""",35.49481056,80.58855337
+ye beech beech me kai aise msg aa re hai thoda darr lagg raha hai,"These many messages are coming between me, it's making me a bit scared.",ye beech beech mein kaee aise message aa re hai thoda dar lagg raha hai,"These kinds of messages are coming in between, it's making me a little scared.",35.40408539,62.14388292
+nhi nhi me toh me noida wali hu,"I am not from here, I am from Noida.",nahin nahin mein to main noida vaalee hoon,I am from Noida.,35.08439696,77.58725854
+ha thde bht hta h kch,He is very hot.,hai thode bahut hota h kuchh,It is very hot sometimes.,34.98330125,40.03935456
+wohi to mai puch raha hu,I am asking that.,vahee to maee poochh raha hu,I am asking you something.,34.98330125,39.05014179
+phle tum kehte u r a girl,You first said I am a girl.,pahale tum kahate you are a girl,You first said you are a girl.,34.57207846,61.9837637
+mujhe ni pata mai fair hu ya ni,"I don't know, am I fair or not.",mujhe naee pata maee fair hu ya naee,"""I don't know if it's fair or not.""",34.376388,60.05866588
+ab bta sch me kya namm h tera,What is your name now?,ab bata sach mein kya naam hai tera,What is your real name?,34.3294524,55.68905039
+mai phle chat kia karti tji,I first used to chat.,maee pahale chat kiya karatee thee,She used to chat first.,34.3294524,62.37410782
+uss time last msg send kiya tha ye ye dono jagha,"This time the message was sent last, both of us are at different places.",us time last message send kiya tha ye ye donon jagah,"You sent a message last time, both of us were at different places.",33.88714363,64.19687334
+ok ye mere ko mile to me apni tarah se batt karunga,"If you meet me, I will talk to you in my style.",okay ye mere ko mile to mein apanee tarah se baat karoonga,"""Okay, if you can meet me, then I will talk to you in my own way.""",33.75297424,48.67376971
+lekin aap batao na kaja rehtw ho,"But you tell me, is it not a problem?",lekin aap batao na kaja rahate ho,"But you tell me, are you staying at Kaja Rahate?",33.5295721,35.23254355
+tha pitne ke baad usmei sabhyata aa gyi,"After the pit, he gained respect.",tha peetane ke baad usamen sabhyata aa gayee,"After the earthquake, he gained respect from everyone.",33.27714552,47.18805737
+are me in general puch rahi thi,You are generally asking me.,are me in general poochh rahee thee,You are generally being asked.,32.46679155,63.19057175
+arre toh reply nhi aa raha tha,The reply is not coming.,are toh reply nahin aa raha tha,The replies are not coming.,32.46679155,60.74911501
+aaj kal ke logo ke saath aise hi baat karni padti hai,"Today, it is necessary to talk in such a way with the people of today.",aaj kal ke logo ke saath aise hee baat karanee padatee hai,"Today, it is necessary to have such conversations with modern people.",32.01406062,49.02516039
+khud to krte hi hai bakiyon ka bhi krte hai,"""I do it myself, I also do it for others.""",khud to karate hee hai baakiyon ka bhee karate hai,"""I can do it myself, others can also do it.""",32.00286101,56.73779013
+maine bhi din bhar baat ni ki,"""I also didn't talk all day.""",mainne bhee din bhar baat naee kee,"""I also did not talk to anyone all day.""",31.98048439,54.63663547
+ohh chaya tumari bhen hai kya,"""Oh, Chaya, are you a sister?""",oh chaya tumhaaree bahan hai kya,"""Oh Chaya, are you my sister-in-law?""",31.70233139,51.23383434
+to mohtarma kya karti ho aap,What do you do for your respected mother?,to mohatarama kya karatee ho aap,What do you do to Mohatarama?,31.55984539,41.63016197
+tumhare vaha sach mei sode bolte h,"You speak the truth, it is heard.",tumhaare vahaan sach mein saude bolate h,You speak the truth in your vehicle.,31.55984539,53.38551698
+lets complete this 1st flow tut jaygaa,Let's complete this first flow tutorial.,lets complete this first flow toot jaega,"Let's complete this first flow, it will be done soon.",31.499993,61.09404339
+hissa banoge tabhi to pta chlega ke ye fizool hai ya befizool,You will know if it's foolish or not when you divide it.,hissa banoge tabhee to pata chalega ke ye fizool hai ya befizool,"You will know when you divide it, whether it is foolish or not.",31.38295417,68.31322071
+woi ek kushi ka sahara hai,He is a source of happiness.,vahee ek khushi ka sahara hai,It is a place of happiness.,30.73940765,62.70853037
+true caller p sb dikhta h,True caller p sb dikhta hai.,true caller p sab deekhata h,True caller p sab deekhata hai.,30.73940765,59.95592678
+mein isliye pehle se keh rha tha dont leave,"""I was already telling you, don't leave.""",mein isalie pahale se kah raha tha dont leave,"""I have been saying this since the beginning, don't leave.""",30.72059187,29.55866509
+or humare me bhot larkiya thi,There were many young girls among us.,aur hamaare mein bhot ladakiyaan thee,And there were many young women among us.,30.50975216,64.30980472
+to aaj kl ki chant chalak naari ho,"To aaj kl ki chant chalak naari ho. 
+
+Translation: ""To aaj kl ki chant chalak naari ho"" 
+
+Standard English translation: ""To aaj kl ki chant chalak naari ho""",to aaj kee kee chant chaalaak naaree ho,"To aaj kee kee chant chaalaak naaree ho. 
+
+Translation: ""To aaj kee kee chant chaalaak naaree ho"" 
+
+Standard English translation: ""To aaj kee kee chant chaalaak naaree ho"" 
+
+This is already in standard English, so no translation is needed.",29.8638068,50.0316576
+naam bataane ki bhi rkhi h kya,Is naam bataane ki bhi rakhii hai kya?,naam bataane kee bhee rakhee h kya,Is naam bataane kee bhee rakhee hai kya?,29.84745896,59.51047932
+very glad at last found a girl yrr,"""Very glad at last found a girl yrr"" translates to ""I am very happy that I finally found a girl.""",very glad at last found a girl yaar,"""Very glad at last found a girl yaar.""",29.81792161,64.43570095
+agr sahi ni lgta to mna kr dete hai ignore krne walon mei se ni hai,"If it seems right, then ignore those who ignore, it's not among those who ignore.",agar sahee nahee lagata to mana kar dete hai ignore karane vaalon mein se naee hai,"If it's not right, then we ignore it, it's not new to be ignored among those who ignore.",29.746709,59.65737464
+to ye bhi sure nai h na k tum ladki hi ho,You are not sure if I am a girl.,to ye bhee sure nahin hai na ke tum ladakee hi ho,"You are not sure either, nor do you know if I am a boy.",29.69522453,40.38451594
+aur kya maine bhi bahut sunaya frr,And what else I have heard a lot.,aur kya mainne bhee bahut sunaaya frr,And what else have I heard a lot about.,29.55801302,63.74137122
+apne baap se aise baat krta h,Talks to his father in such a manner.,apane baap se aise baat karata h,You talk to your father in such a way.,29.55801302,44.70561707
+abhi to chuso meri chut ko,"""Abhi to chuso meri chut ko"" translates to ""Drink my juice now"".",abhee to chooso meree chut ko,"""Abhee to chooso meree chut ko"" translates to ""Abhee to chooso meree chut ko""",29.40049592,41.78319144
+or shayad meri tabiyat ni thik isliye bhi,Or maybe my health is not good that's why.,aur shaayad meree tabiyat nahin theek isalie bhee,And probably my health was not good that's why also.,29.37716784,53.41347824
+acha chal bhaii apna gud nyt bandhiyya naii hoti yahan par saala friends ke naam pe business kar rahha hai yeh log,"Good job, brother, your good night is being broken here, a business is being done in the name of friends, these people are doing it.",aacha chal bhaee apana good night baandhiyaya naee hotee yahaan par saala friends ke naam pe business kar rahaha hai ye log,"""Good night, brother, I have tied a bandana here, but these people are doing business in the name of friends, they are not even hot.""",29.10261075,57.63829064
+nahi bola to yahi jaata hai,"If not spoken, this is what is understood.",nahin bolai to yahee jaata hai,"If you don't speak, this is what happens.",29.07153685,36.92330334
+google baba samjh ni aa rahe,Google Baba is not understanding.,google baaba samajh nahin aa rahe,Google is not understanding the society.,29.05925408,60.78031119
+toh mera credit card max kar degi woh,So my credit card will be maxed out by her.,toh mera credit card max kar degee vo,So my credit card is maxed out.,28.99784415,70.56106317
+the bad thing is ki aaj v mujhe dinner krne jana h,The bad thing is that I have to go for dinner today.,the bad thing is kee aaj vo mujhe dinner karane jaana hai,The bad thing is that he is asking me to have dinner with him today.,28.86883041,48.93479569
+wo bhi guitar wale lounde le jaayein hai,Those boys also took the guitar along.,vo bhee guitar vaale lounde le jaen hai,He is also going to take the guitar along.,28.46946938,51.27419966
+aap kyu sorry bol re ho,You are apologizing.,aap kyon sorry bol rahe ho,You are apologizing for what reason?,28.08708327,55.80684606
+main chali sonee par jaane ka mnn nhii kr rha,"I am not going to sleep, my mind is not calm.",main chalee sonee par jaane ka man nahin kar raha,"I am not going to the sun, I am not thinking of going.",27.88569357,34.03392984
+basic info to hai hi ab tumko,"The basic info is there, it's just that now it's for you.",basic infromation to hai hee ab tumako,"Basic information to you, now it's for you.",27.82462329,51.05578021
+ab tak ek bhi bandi nhi mili,"""Ab tak ek bhi bandi nhi mili"" translates to ""So far, no bandi has been found.""",ab tak ek bhee bandee nahin milee,"""Ab tak ek bhee bandee nahin milee"" translates to ""Not a single person has been found so far.""",27.81285585,48.53846545
+mai to tumhe pyar se rkhunga,I will keep you with love.,maee to tumhe pyaar se rakhoonga,I will keep loving you.,27.77619034,50.23450231
+bhai tu repeat hua hai kya,"Have you repeated it, brother?",bhaee too repeat hua hai kya,"Has it been repeated, brother?",27.77619034,54.80842708
+bht mushkil se control krne ki try kr rha hu m,I am trying very hard to control it.,bahat mushkil se control karane kee try kar raha hu mai,I am trying to control it with great difficulty.,27.75806054,45.21121027
+yr humor bada sahi hota hai,Your humor is very funny.,yaar humor bada sahee hota hai,"Friend, humor is very good.",27.48254571,44.81705202
+abhi aap hi ke msg padh ragi thi,You just read my message.,abhee aap hee ke message padh rahi thee,You are currently reading my message.,27.48254571,37.53900083
+mera net khtm ho raha h,My net is shutting down.,mera net khatam ho raha h,My net is being cut off.,27.48254571,35.96077749
+to mai bhi gumnam ho jat hu,I am also becoming unaware.,toh mein bhee gumanaam hooon jaata hoon,So I am also considered unknown.,27.48254571,27.54501895
+jo btaya phle vo pta nhi,"""Whoever told first, he doesn't know.""",jo bataaya pahale vo pata nahin,"""Whoever told it first did not know.""",27.30120863,57.83249218
+fb pe hu tbhi toh chat kr rhe hai,We are chatting on Facebook.,facebook pe hu tumabhee toh chat kar rahe hai,You are chatting with me on Facebook.,27.22230298,62.74789765
+mai zyada science fiction wali dekhta hu,I watch more science fiction.,main jyaada science fiction vaalee dekhata hu,I watch a lot of science fiction.,27.22230298,66.34014349
+acha time pass ho rha hoga tera nhi,"You will have a good time, it won't be yours.",aacha time pass ho raha hoga tera nahin,"You must be having a good time, not yours.",27.09198855,44.84172501
+ye kuch zyada hi ho gya,This has gone a bit too far.,ye kuchh jyaada hee ho gaya,This has become a bit too much.,27.05411345,46.08047723
+ak baat toh sach bata do,Tell me the truth.,ek baat to sach bata do,"One thing, tell the truth.",26.65429558,42.92295288
+maine to kaha bhi ni ki accept karo,"""I already told you, don't accept it.""",mainne to kaha bhee naee kee accept karo,"""I had said before, I didn't accept it.""",26.47795226,41.60649983
+ladke ho toh khud chat leave krdo,"If you are a boy, then leave the chat yourself.",ladake ho toh khud chat leave karado,"If you are a lad, then you yourself leave for chat.",26.35585926,49.60180395
+tum ek baari fb pe request bhej do,Send a request on FB once.,tum ek baaree facebook pe request bhej do,You send a request on Facebook.,26.26909894,54.19069334
+main dhoni se bhi mili hun,"""I have been blessed more than Dhoni.""",main dhoni se bhee milee hoon,"""I have also met Dhoni.""",26.26909894,45.00820176
+aur tumhe seekhne se matlab hai,And you have a meaning to learn from it.,aur tumhe seekhane se matalab hai,And you have learned from it.,26.26909894,62.11740506
+pic to apni bhej sakti ho,You can be able to send a picture to your friend.,picture to apanee bhej sakatee ho,You can send a picture to me.,26.20251007,63.86481907
+actually clg me hu toh mam ne bulaya tha isiliye,"Actually, I am a college student, that's why the teacher called me.",actually college mein hoon to madam ne bulaaya tha iseelie,"Actually, I am in college, so the madam had called me.",26.0127844,52.10840826
+tumhara sem shuru hone wala hoga na,Your semester is going to start soon.,tumhaara semester shuroo hone vaala hoga na,Your semester will start soon.,25.8486577,69.36697456
+agar ek baar isme chat off hua,If this has been turned off once.,agar ek baar isamen chat off hua,If this has happened once.,25.8486577,51.15777376
+to tum thoda mahol bnao n mai continue kr dunga,"""Let's create a little atmosphere, I will continue.""",to tum thoda maahaul banao na maee continue kar doonga,"Don't make a big deal out of it, mom, I will continue.",25.8412128,38.19432229
+yess uske sath kaafi kri h,"""Yes, a lot of work has been done with him.""",yes usake saath kaaphee kri h,"""Yes, we can have coffee with him.""",25.71200803,42.15409601
+ladkiyon ko toh time hi nahi hai,Girls don't even have time.,ladakiyon ko to time hee nahin hai,The children do not have time.,25.57539058,38.61729224
+apn to abhi paida hue hai,You are just born.,apan to abhee paida hue hai,You are born now.,25.40663741,42.24115596
+and kal raat ko bhi yahi hua,And the same thing happened last night.,and kal raat ko bhee yahee hua,And it happened the same way last night.,24.81322388,64.0215449
+abb aur kya kya juth bola hai wo bhi sach bol do,Ab batao kya kya juth bola hai wo bhi sach bol do.,abb aur kya kya jooth bolai hai vo bhee sach bol do,Ab aur kya kya jooth bolai hai vo bhee sach bol do.,24.71244255,49.49547703
+reee december mai christmas or new year tak business fullproof chalta hai,"""Business runs fullproof until Christmas or New Year in December.""",reee december maee christmas or new year tak business fullproof chalata hai,"""December is full-proof for Christmas or New Year business.""",24.71244255,62.10572658
+na jaan na pehchan milne ka sapna,The dream of not knowing or recognizing each other.,na jaan na pahachaan milnai ka sapana,"The dream of meeting again, without knowing each other.",24.70315512,55.20255696
+hostel m hi to zindgi k kisse bante h,The hostel is where life begins.,hostel m hee to zindagee ke kisse banate h,The hostel is where I make memories for a lifetime.,24.54947544,42.94979219
+tumhe bahut jaldi h lene ki,You have to take it very soon.,tumhe bahut jaldee hai lene kee,You are very eager to take it.,24.44615112,38.74065103
+achaa to mai stop karra hu,"Good, so I stopped.",achchha to mein stop karra hu,"Good, I have stopped.",24.27458859,52.00545181
+sach m m shock ho gya ki first time msg kr rha or ayse kese koi param param krne lga,The person is shocked to be receiving a message for the first time and is wondering how someone can start paramour with someone like that.,sach mein mein shock ho gaya kee first time message kar raha or ese kaise koi prem prem karane laga,"In reality, I was shocked because he was sending me a message for the first time and I got to know how someone falls in love.",24.22182957,46.56035639
+lken breakup relationship bnne se pehle ho jata ha,Like a breakup relationship happens before.,lekin breakup relationship banane se pahale ho jaata ha,But it happens before making a breakup relationship.,24.17723702,69.04555165
+subah see dekh rahe h bhailog hi h,"""Early in the morning, I am seeing boys.""",subah see dekh rahe h bhaeelog hee h,"""Watching in the morning, brother, it's getting late.""",24.10747304,32.11163608
+aabhi aapki bhabhi ko bore kar raha hu,I am currently boring your sister-in-law.,abhee aapakee bhaabhee ko bor kar raha hu,I am currently talking to your sister.,24.07856555,60.79269113
+ha bhai isiliye stop kar rahi hu,I am stopping for this reason.,hai bhaee iseelie stop kar rahee hu,"Hello sister, I am stopping this.",24.07856555,43.18844144
+bad me bhi nai karna chahiye,"Bad me bhi nai karna chahiye. 
+
+Translation: Bad things should also be avoided.",baad mein bhee nai karana chaahie,Bad things should also be done in new ways.,23.96182906,54.08536121
+arey kaha gayab ho jaate ho bhai,"""Are you going to disappear, brother?""",are kaha gaayab ho jaate ho bhaee,"""Are kaha gayab ho jaate ho bhaee"" translates to ""Are you going to disappear, sister?""",23.53754005,38.7353466
+muje laga har bari koi new ata hoga,"""I feel that every household will have something new.""",mujhe laga har baree koee new aata hoga,"""Everyone will get something new.""",23.46235032,50.14197219
+arey pata hai india se hi ho,It is known that it originated from India.,are pata hai india se hee ho,We know that it is from India.,23.35689889,56.16000582
+bhagwan bhi nhi chahta hm chat naa kre,God also doesn't want us to do this.,bhagavaan bhee nahin chaahata ham chat na kare,God also does not want us to chat.,23.35689889,66.67792141
+but at least bnti to thi,"But at least, Banti to this.",but at least banatee to thee,But at least banatee to thee.,23.35689889,45.64671086
+shift me nai hai mera job,My job is not shifting.,shift mein nai hai mera job,My job is new in the shift.,23.2634727,46.87737121
+kiska ashish maa ka yaa baap ka,Whose Ashish is mother's or father's.,kisaka ashish maan ka ya baap ka,"Whose Ashish is this, son's or father's?",23.09996685,65.89682794
+vaise kya kya krna psnd h apko,"What do you want to do, you are thinking.",vaise kya kya karana pasand hai aapako,"What do you like to do, it's up to you.",23.02103699,39.12278813
+ni toh m stop kr dungi,"""I will stop you.""",nahin to m stop kar doongee,"If not, then I will stop.",22.77210132,40.49472611
+haan unknown ko jitta chahe gaaliyaan de skte hai,"Yes, unknown can be defeated even by giving insults.",haan unknown ko jeetata chaahe gaaliyaan de sakate hai,"Yes, an unknown person can be defeated even if they are given insults.",22.69624787,53.63714889
+bhai logon se hi time pass karna padta hai,"""Brothers, one has to pass time with people.""",bhaee logon se hee time pass karana padata hai,There is a need to pass time with friends.,22.4169335,43.15763885
+haan bhai ldki ko kya jaroort anonymous se chat krne ki,"Yes, brother, what is the importance of a girl chatting anonymously?",haan bhaee ladakee ko kya jaroorat anonymous se chat karane kee,"Yes, sister, what is the need for the boy to chat anonymously?",22.36609332,51.12202372
+mai nahi jaanta kisi bhi senior ko mera abhi 1st sem hai,"""I don't know if any senior knows that I am currently in my 1st semester.""",main nahin jaanata kisee bhi senior ko mera abhi first semister hai,"""I don't know any senior of mine, it's my first semester.""",22.25025329,55.47481723
+tab tak mai wait karta hu,"""I am waiting until then.""",tab tak maee wait karata hoon,I am waiting for now.,22.08959113,49.60754345
+ap ghr me sbse bade hain,You are the largest in the house.,aap ghar mein sabse bade hai,You are the biggest at home.,22.08959113,44.48535255
+kyu bhaee iitians facebook use nahi karte kya,Do IITians not use Facebook?,kyon bhaee itana facebook use nahin karate kya,"Why sister, don't you use Facebook?",21.64910073,39.32422807
+i guess sharmin ladki ka naam hai,I guess Sharmin is a girl's name.,i guess sharmin ladakee ka naam hai,I guess Sharmin Ladakee's name is Sharmin Ladakee.,21.57365265,40.56674431
+itna stranger b nahi hona chahiye naa,It should not be such a stranger.,itana stranger b nahin hona chaahie na,It is not good to be a stranger.,21.57365265,42.37985671
+mera frank talk na mere pe hi bhari padh jata hai,"""My frank talk is only read by me.""",mera frank talk na mere pe hee bhaaree pad jaata hai,"""My frank talk is not on my head, it is on my bare shoulder.""",21.35523292,36.8170075
+africans ka bhi 8 inch hota h,Africans also have an 8 inch.,africans ka bhee aath inch hota h,Africans also have an average height of 5 feet 9 inches.,21.28139771,44.04162019
+pooja ji kamaal karti ho aap bhi,"Pooja ji does wonders, you too.",pooja jee kamaal karatee ho aap bhee,"You are doing a great job of worship, you too.",20.96902556,24.98050486
+avi kharab h toh kal aacha hoga,"If it's bad now, then it will be better tomorrow.",avi kharaab h toh kal achchha hoga,"If the air is bad now, it will be good later.",20.9600434,41.77958044
+tbhi tum bol rhi thi ki raat ko krenge,You were talking about what will happen at night.,tabhee tum bol rahee thee kee raat ko karenge,You are talking about doing something at night.,20.55668085,49.79180979
+haan tumlog bht brilliant hote ho na,"""Yes, you all are very brilliant.""",haan tumalog bhat brilliant hote ho na,"Yes, you are brilliant.",20.55668085,70.29252043
+baap bhi nhi pehchann payeng smjhaaa,"The father also doesn't recognize, seems to understand.",baap bhee nahin pahachaan paenge samajha,The father will also not be able to understand.,20.55668085,50.7179767
+ki mai phle packing kar lu,"""Can I pack it first?""",kee maee pahale packing kar loo,Please pack it first.,20.55668085,55.20456259
+bc tekko wo to mili mekko to londo k siva kuch na mila abhi tk,"""BC, it was tough, I went to London, but I didn't get much, still waiting.""",bc tekko vo to milee mekako to londo k seeve kuchh na mila abhee tak,"""Because it was tough, we managed to get it in London, but we didn't get much of it yet.""",20.52257228,47.21970821
+kam se kam accept to kar sakta hu ki haa galti hui hai,I can accept to some extent that a mistake has been made.,kam se kam accept to kar sakata hoon kee haan galatee hue hai,"I can accept to do it at least, yes there is a mistake.",20.49288723,44.28564082
+par bandi bhav nai dalti be,"The given Hinglish sentence translates to Standard English as: 
+
+""By the band, the price is not fixed.""",par bandee bhaav nai daalatee be,"""par bandee bhaav nai daalatee be"" translates to ""by the people, the price is not increased""",20.33171066,39.25351614
+tujhe kbhi nhi milegi ya pr ladki,You will never find a girl like that.,tujhe kabhee nahin milegee ya par ladakee,You will never meet or be a woman.,20.16494558,42.41259578
+cool baby or bata life me kya chl raha he,"What's happening in life, cool baby?",cool baby aur bata life mein kya chal raha he,"""cool baby and what is happening in life""",20.13095486,64.12021639
+name me kya rakha he baby,What is kept for the baby?,name mein kya rakha he baby,What is kept in the name of the baby.,20.02485075,48.69386176
+uh agar photo dekhna hota to i would stalk girl on fb rather than doing it here,"If I had to look at photos, I would rather stalk a girl on Facebook than do it here.",yah agar photo dekhana hota to i would stalk girl on facebook rather than doing it here,"If I had seen this photo, I would have stalked the girl on Facebook rather than doing it here.",19.87207216,52.22500763
+bhai de na introgaali deke bhaagio mat,Don't run away after introducing yourself.,bhaee de na introgaali deke bhaagio mat,"Don't run away, give me your introduction.",19.74063137,54.58547984
+tab to jail me ni daal sakte na,You can't put me in jail.,tab to jail mein naee daal sakate na,You cannot enter a new deal in jail.,19.74063137,33.42264092
+upper andra pradesh bhi to hai,Upper Andhra Pradesh is also there.,oopar andhra pradesh bhee to hai,There is also Andhra Pradesh above.,19.64073255,57.77015939
+hahahaha sab bandi hi dhund re,Everyone is being searched.,hahahaha sab bandee hee dhoondh re,Everyone is searching for something.,19.35769349,43.2851826
+koi ldki hi ni h yha,No girl is here.,koee ladakee hee nahin hai yahaan,There is no boy here.,19.35769349,22.15676414
+mujhe to chai bhi mil gyi,I got tea as well.,mujhe to chaay bhee mil gayee,I also got tea.,19.30486975,40.05051496
+pehchan hi liya hoga tumne mujhe,You must have recognized me.,pahachaan hee liya hoga tumane mujhe,You have already taken me.,19.30486975,22.26242099
+ok mko 10 min baad milana m ja raha,"""Okay, I am going to meet you in 10 minutes.""",ok mako das minute baad milaana m ja raha,"""Okay, we will meet in ten minutes.""",19.10408161,43.00335295
+thik hai avi raat baaki h,"It is fine for now, the rest is left.",theek hai abhee raat baakee hai,"It is okay for now, it is still night.",19.08165456,31.61462372
+mere papa ka business hai kuch karne ki zarurat nahi hoti,"""My father's business doesn't require much to be done.""",mere paapa ka business hai kuchh karane kee jaroorat nahin hotee,"""My father's business is such that there is no need to do anything.""",18.77491888,43.02776771
+aisa na h yr mne to abhi tmko dekha hi ni,"I haven't seen you yet, I just saw you now.",aisa na h yaar mane to abhee tumako dekha hee naee,"That's not what I mean, I have seen you now.",18.52797256,38.17009161
+hum ek dusre ko jante ni kya hum sex chat kre,"We don't know another person, what we are doing is sex chat.",ham ek doosare ko jaanate nahin kya ham sex chat kare,Do I know another person what do I do for sex chat.,18.47686042,57.50693963
+tumhe nhi krni to mna krdo,"If you don't have to do it, then don't.",tumhe nahin karanee to mana karado,"If you don't know, then let me know.",18.36028135,40.5021416
+aapki id par send ki hai dekh lo,"It has been sent to your ID, check it.",aapakee identity par send kee hai dekh lo,"Your identity has been sent, see it.",18.36028135,40.24126937
+waise superwoman ko khana bana ne me itna time lagta hai kya,"""Actually, it takes me a lot of time to cook for Superwoman.""",vaise superwoman ko khaana banaa ne mein itana time lagata hai kya,"""Does it take so much time to cook for a superwoman?""",18.20705281,54.27703947
+continuously dusre din gussa dila raha hu tumhe,You are continuously getting angry with me.,continuously doosare din gussa dila raha hu tumhe,You are continuously infuriating me on the second day.,18.19037114,45.84479079
+are baat band nai hui thi,The conversation had just started.,are baat band nahin huee thee,The conversation did not end.,17.9652056,57.48247634
+iske lie to technical knowledge lagega,It will require technical knowledge to lie.,isake lie to technical knowledge lagega,It will lie to technical knowledge.,17.9652056,72.3340105
+m to sch bol rha hu,I am talking to school.,m to sach bol raha hu,I am speaking the truth.,17.9652056,23.04625703
+tum padai bhi kar rahe ho kya,Are you studying as well?,tum padhaee bhee kar rahe ho kya,Are you also reading?,17.9652056,31.80467
+ladkiya yaha waise bhi kyun aayengi,Why would girls come here in such a way?,ladakiya yahaan vaise bhee kyon aaengee,Why will the girls come here?,17.74740528,54.54906397
+leg piece me kya khate h wo,What do you eat in the leg piece?,leg piece mein kya khaate h vo,"In the leg piece, what is eaten.",17.74740528,50.01183237
+vandana naam ki milti hai baar baar,"Vandana naam ki milti hai baar baar. 
+
+Translation: Vandana is found again and again.",vandana naam kee milatee hai baar baar,"The given Hinglish sentence translates to: ""Vandana is being repeated again and again.""",17.69497515,36.76864736
+tumhe kya zroort hai puchne ki tumhe toh pta hi hai ki main kon hoon m or f,"You want to know what's urgent, you already know who I am, M or F.",tumhe kya zaroorat hai poochhane kee tumhe to pata hee hai kee main kon hoon male or female,"You need to know what is required to ask, you already know that I am male or female.",17.60394738,39.19964397
+kaja tha na hm fir milenge,"We were supposed to meet, we will meet again.",kaha tha na ham phir milenge,It was said that we will not meet again.,17.54219848,39.60541291
+mere bhai yaha kya sab males hi hai,"My brother, all the men here are males.",mere bhaee yahaan kya sab males hee hai,"""My sister, all the males here are what?""",17.49165063,50.07305209
+ya messenger ki chat koi or dekh skta hai,"Yes, someone else can see the chat of this messenger.",yes messenger kee chat koee aur dekh sakata hai,"Yes, anyone can see the messenger's chat.",17.24222129,52.96110993
+lagta hai pulao kuch jyada hi achaa banati ho,It is said that pulao is made a bit too well.,lagata hai pulao kuchh jyaada hee achchha banatee ho,"The rice is a bit too much, it's made well.",17.24222129,33.59606582
+fb par hi dekhi hai maine,I have seen it only on Facebook.,h par hee dekhi hai mainneq,"I have seen him, I have seen him.",17.20339087,30.47911147
+ranchi toh bagal m hi h,Ranchi is in Jharkhand.,ranchi to bagal mein hee hai,There is in Bagal from Ranchi.,17.03057836,26.47878042
+tera juice bhi chus rha hu chut ka,"Your juice is also being consumed, cut it.",tera juice bhee choos raha hoon chut ka,"I am also choosing your juice, please cut it.",16.80740752,37.0681895
+ab apne apne life m busy,You are now busy with your own life.,ab apane apane life m busy,"From now on, I am busy with my own life.",16.73594937,45.74034524
+mera to kam hi wahi he,"""My income is very low.""",mera to kaam hee vahee hai,"""My work is just that.""",16.51582159,13.31255851
+chalo koi to accha mila baat krne k lie,Let's find someone good to talk to.,chalo koee to achchha mila baat karane ke lie,Let someone good come to talk.,16.51582159,55.97238688
+kai sentence me tum sahi ni lagta,You don't seem right in this sentence.,kaee sentence mein tum sahee nahee lagata,You are not right in that sentence.,16.51582159,54.26031121
+laura le le malum chal jayga,Laura will go to the wrong place.,laura le le maaloom chal jaayega,Laura will surely go to school.,16.51582159,38.12331887
+mere saath to kai bar ese log baat kiye jin hone apne secrets share kiye,Many people have come with me and shared their secrets.,mere saath to kaee baar aise log baat kiye jin hone apane secrets share kiye,People have often talked to me in such a way that they shared their secrets.,16.48115892,46.11676275
+kyuki aksar raat k 3 bje hm log hi tym pass krte h,"Because often at 3 o'clock in the morning, we are the ones who pass the time.",kyukee aksar raat ke teen baje ham log hee time pass karate h,We often pass time at three o'clock in the morning.,16.46702986,59.43640652
+so dear apne baare mei or btao n kuch,"""Tell me more about yourself.""",so dear apane baare mein aur batao n kuchh,"""Tell me about myself, and don't say anything.""",16.40914928,29.48641531
+hahahah are koi ni first year to clg m set hone m nikl jati h second year s suru hoti h,"""Hahahah, some people get selected in the first year of college, but it usually starts from the second year.""",ha are koee naee first year to college m set hone m nikal jaatee h second year s suru hotee h,"She is going to college for the first year, she is going to be set in the second year.",16.29944673,44.78300914
+nahi tum tumhare dimag ki tarag fake lagta haai,You are not acting according to your intelligence.,nahin tum tumhaare dimaag kee tarah fake lagata hai,"You are not like your brain, you are fake.",16.14682616,31.12425011
+bs aise hi kisi ka reference de rahi,It is referring to someone in this way.,bas aise hee kisee ka reference de rahee,He is giving a reference to someone in that manner.,16.14682616,40.21091196
+ladki hai hi nhi yaha lagta hai,"There is a girl, it doesn't seem so.",ladakee hai hee nahin yahaan lagata hai,"There is a lad here, he does not stay.",16.05851637,34.80302407
+kyu purane wale bech diye kya olx pe,The old one was sold for how much on OLX.,kyon puraane vaale bech die kya olx pe,Why old used items are sold cheap on OLX.,15.85116569,25.75825105
+jaiye hm nai baat krte apse,"""Come, let's have a new conversation with you.""",jaiye hum nahin baat karate aapase,"""Come, we don't talk to each other.""",15.85116569,25.19368705
+bhai tu mar kyo nahi jata kitni bar milega,"You won't die, no matter how many times you meet.",bhaee too mar kyon nahin jaata kitanee baar milega,Why doesn't the brother know how many times he will meet.,15.85116569,35.67009842
+ohh thn fir kaha sy ho basically,"""Oh then he said basically""",oh then phir kaha sai ho basically,"""Oh, then he said, 'it is basically'.""",15.7499965,53.91389841
+mai 11 bje uthti or 12 bje nikal jati,I wake up at 11 o'clock and go out at 12 o'clock.,maee 11 baje uthatee aur 12 baje nikal jaatee,She gets up at 11 and leaves at 12.,15.72780094,25.60147848
+ab jyada rudeness dikhai jaayegi meko,Ab jyada rudeness dikhai jaayegi meko.,ab jyaada rudeness dikhaee jaayegee meko,Ab jyaada rudeness dikhaee jaayegee meko.,15.61969968,65.4968511
+her koi fake nahi hota hai,She is not fake at all.,her koee fake nahin hota hai,She is never fake.,15.61969968,37.97758252
+phr week me 1 bar krna,"""Go to the bar once a week.""",phar week me ek baar karana,Once a week.,15.61969968,64.9044903
+ladki ban k baat kr raha tha,The girl was talking to me.,ladakee ban ke baat kar raha tha,The boy was talking about something.,15.61969968,37.09422526
+bhai sab indians hi hai kya isme,"""Are all of you Indians?""",bhaee sab indians hee hai kya isamen,Are all these Indians?,15.61969968,51.72979751
+arre yaar kam se kam beach jaa kr to aankh sek lete hoge,"""Are yaar, at least go to the beach so you can get some sleep.""",are yaar kaam se kaam beach ja kar to aankh sek lete honge,"We will go to the beach from work, so our eyes will be tired.",15.46426045,30.29469875
+tmlg pta nhi kaise jeete ho saare,"You don't know how to live, everyone.",tameej pata nahin kaise jeete ho saare,The entire world is living without knowing how to live.,15.27072535,27.35114538
+ruk id bol friend rqst bhejti hu,You sent a request to your friend.,ruk identity bol friend request bhejatee hoon,I have sent a friend request to you.,15.25487608,58.49013046
+ase kyu lga ki bekar h,Why did you become useless?,aise kyon laga ki bekaar h,Why is it stuck being useless?,15.20721822,32.71002771
+bhai jane de yr loag chutyaa banate hai,"Brother, people deceive others for their own benefit.",bhaee jaane de yaar log chutyaa banaate hai,"""Brother, people make fools of each other.""",15.18720711,43.38696466
+same date wale to bhot kam milte hai,People who share the same date are very rare.,same date vaale to bahut kam milate hain,"""Very few people meet on the same date.""",15.18720711,42.15332589
+tum help kro n mahol bnane mei yr,You help me in creating an environment.,tum help karo na maahaul banaane mein yaar,"You help me, don't make the atmosphere, friend.",15.18193916,26.97005247
+saari baaten yahi pe kar loge kya,All discussions will end at this point.,sari baaten yahee pe kar loge kya,All discussions will be done here what will you do.,15.18193916,45.15034669
+bs tm hi online hoge sayad isliye,"""BS will be available online, probably because of this.""",bas tum hee online honge shaayad isalie,"You will be online, probably.",15.13321863,63.32829857
+ladke hi ladki ban k baat karte h,"""Talking only to girls, not to boys.""",ladake hee ladakee ban ke baat karate h,"""Boys will be boys.""",14.99110695,25.34677457
+friend request bhai abb candy crush ki request thodi na dene ko kahunga,"""Friend request, brother, I will say to stop giving Candy Crush requests for a while.""",friend request bhaee abba candy crush kee request thodee na dene ko kahoonga,"""Friend request bhaee abba candy crush kee request thodee na dene ko kahoonga."" 
+
+Translation: ""Friend request brother, I will say don't give Candy Crush requests too much.""",14.9606116,35.33549435
+aree ismei hurt wali kya baat,"What is the matter, are you hurt?",are isamen hurt vaalee kya baat,"Are you hurt, what's the matter?",14.92372948,61.47794275
+jisme wo red balls hoti haii,In which she has red balls.,jisame vo red balls hoti haii,The red balls are hot.,14.53576842,39.30954911
+last min group discussion mei yahi notes dilata hai,"This is the Standard English translation of the given Hinglish sentence:
+
+""These are the notes that I deliver in the last minute group discussion.""",last minute group discussion mein yahee notes dilaata hai,"In the last minute group discussion, these notes are given.",14.47953616,59.26546445
+gumnam rahke taali bajane ka kya faayda,What is the benefit of playing the drums while standing somewhere?,gumanaam rahake taalee bajane ka kya phaayada,What is the advantage of having a tall banana tree?,14.32314508,27.21022573
+vaise mujhe parmatma bhi khte h,"Actually, God also tells me.",vaise mujhe paramaatma bhee kahate h,"Actually, they also call me Paramatma.",14.31720073,32.74252333
+hero mafik jaisi koi update dali hai,"There is an update like a hero, something has been updated.",hero maaphik jaisee koee update daalee hai,The hero has been updated like some update has been made.,14.21167244,48.54857759
+chal bhai chalta hu kisi or ki talaash mai,"""Let's go, brother, we are searching for someone else.""",chal bhaee chalata hoon kisee aur kee talaash mein,"Let's go, I am going to search for someone.",13.91231164,51.63588826
+ladkio ke pass time nhi hota,The time does not pass with boys.,ladakeeo ke paas time nahin hota,The boy does not have time.,13.88809517,44.15526853
+full pic h betha hund brown jaket h,Full picture of a brown jacket.,full picture h baitha hoon brown jacket h,"I am sitting on a full picture, I am wearing a brown jacket.",13.86353367,44.29509374
+to kahi or to jana pdega na,"To go or to stay, one will have to decide.",to kahee aur to jaana padega na,You will have to go there and you will have to know.,13.79248422,29.51634936
+tu sach me ladki haina there are many boys jo ladki ka naam batake fir gaali bakte hain,"You are not a girl, there are many boys who insult girls if they mention a girl's name.",too sach mein ladakee hona there are many boys jo ladakee ka naam bataakar phir gaalee bakate hain,"There are many boys who, after naming a boy, have gone back on their words.",13.78592993,36.84783548
+yr jb bhi aao bs id message kr dena,"""Whenever you come, send a message on the ID.""",yaar jab bhee aao bas identity message kar dena,"When you come, just send an identity message.",13.67440668,41.30867549
+bilkul point to point baate krte h,"The Hinglish sentence translates to: 
+
+""bilkul point to point baate krte h"" 
+
+ translates to: 
+
+""we are having a point to point conversation""",bilakul point to point baate karate h,"""Let's have a point to point conversation.""",13.59779634,50.05473836
+m to tumhe jaana chah rha hu,I want to go to you.,m to tumhe jaana chhah raha hu,I am still going to meet you.,13.54037246,16.83468987
+civil engg me construction ka padhte hain,I study construction in civil engineering.,civil engineering mein construction ka padhate hain,"In civil engineering, one studies construction.",13.54037246,67.45506593
+kyu problems bda rhi ho baby,"The problems are increasing, baby.",kyon problems bada rahee ho baby,"Why are big problems happening, baby?",13.54037246,43.11057368
+jinda rha tu agar to mars se aakr milunga tere se,"If you are alive, you will reach Mars from me.",jinda raha too agar to mars se aakar miloonga tere se,"If you are still alive, I will meet you when I come from Mars.",13.50684379,36.91945197
+ha bhai jaat ki koi baat na talta bhagwan,"Don't talk about caste, it's God.",ha bhaee jaat kee koee baat na taalata bhagavan,"Don't argue with anyone about the caste, God.",13.46238089,32.70328935
+aap kya ho ldka ya ldki,"You are what, boy or girl?",aap kya ho ladaka ya ladakee,"What are you, a boy or a girl?",13.46238089,35.70880849
+haa bhai kya obsession hai larkiyo se chat kane ki,"There is a brother, what obsession is there to talk to girls?",haan bhaee kya obsession hai ladakiyon se chat karane kee,"""Yes, sister, what is this obsession of talking to girls?""",13.46216659,43.93532168
+or kch btana chahogi aapne bare me jo muje nhi pta,"You will want to know more about me, but I don't know what.",aur kuchh bataana chaahogee apane baare mein jo mujhe nahin pata,And I would like to know something about you which I don't know.,13.38016138,34.39914743
+koi ka number h ye toh,"""Is there anyone's number here?""",koee ka number h ye toh,"""Does anyone have this number?""",13.13454947,38.36767415
+sab kuch me he leke aaunga kya,"""Will I come with everything?""",sab kuchh main hee leke aaoonga kya,Will I bring everything along?,13.13454947,44.99815161
+mene kab pucha ladka ho ki ladki,I asked a boy when I was a girl.,mainne kab poochha ladaka ho kee ladakee,I asked the boy when he became a lad.,13.13454947,33.58732608
+kamaal to ye hai ke 2 ghnte hone wale haii,It's amazing that this is going to happen in just 2 hours.,kamaal to ye hai ke do ghante hone vaale hain,"""It's amazing that only two hours are left.""",13.0651133,45.04368156
+fir kaam ka nhi h ye mere,"This is not a sentence, it's a phrase. If you provide the complete sentence, I can translate it into Standard English.",phir kaam ka nahin hai ye mere,There is no input to translate. Please provide the Hinglish sentence you would like me to translate into Standard English.,13.0480384,47.76874638
+to jaisa bhi hai wiase hi manage karna padega,It will have to be managed as it is.,to jaisa bhee hai vaisa hee manage karana padega,"To manage something, one will have to manage it in the same way it is.",13.04484848,29.163141
+lagata hai tera baap teri roj leta hai,"You are late, your father lets you go daily.",lagata hai tera baap teree roj leta hai,"Your father is lazy, he lets you go to work every day.",12.63026805,41.41235935
+bhai fir s tu as gya,"Brother, you have finally arrived.",bhaee phir se too paas gaya,"Brother, he has passed by again.",12.6007364,30.6969574
+bar bar nhi puchna pdega ba uhh ke baby ko,"Don't keep asking, it's enough for the baby.",bar bar nahee puchna padega ba uhh ke baby ko,You will have to keep asking for your baby.,12.54931062,36.59661251
+kuch jayda hi mazak udha diya,Some time ago a joke was made.,kuchh jyaada hee majaak uda diya,Some extra jokes were made.,12.22307556,33.34016106
+tujhe ladki lagg raha hu kya,Are you feeling attracted to a girl?,tujhe ladakee lag raha hoon kya,Are you getting angry with me?,12.22307556,27.55408008
+hm koi or search krenge na,No one else will search for it.,ham koee aur search karenge na,We will search everywhere.,12.22307556,43.11846732
+itna bura naam nhi hai yrr,"This is not a sentence that needs to be translated, it seems to be a phrase or a statement in Hinglish. However, if you want the standard English translation of the phrase, it would be:
+
+""It's not such a bad name, you know.""",itana bura naam nahin hai yaar,"It's not a bad name, you know.",12.20128923,37.04431899
+dekhte hai fb p search hoti ho ya nhi,"""I can see on Facebook whether it is found or not.""",dekhate hai facebook p search hotee ho ya nahin,"There is Facebook, do you search or not.",12.01105543,38.26185495
+is chz me bht sensitive h systm mera,This is a very sensitive system of mine.,is cheez mein bht sensitive h system mera,The system is very sensitive in this cheese.,11.99014838,52.05495152
+izzzat se baat kr rha hu digest nhi hoti kya,"""Talking about respect, I am digesting it, does it get digested?""",ijjat se baat kar raha hu digest nahi hotee kya,"""Talking about prestige, do digestive issues occur?""",11.98091453,44.16068152
+mere ghar ke just bahar hi nai,My house is just outside.,mere ghar ke jast bahaar hee nai,The new house is just next to mine in the summer.,11.94386513,29.42145402
+sala barr barr wahi aata he,"The given Hinglish sentence translates to Standard English as: ""That fellow always comes here.""",saala baar baar vahee aata hai,"This sentence translates to: ""It happens again and again.""",11.75029694,44.31358126
+jaatni hu naam bol phle tu,"""I am a woman, call my name first""",jaatanee hu naam bol pahale too,"""Know my name, speak first""",11.73117516,35.97984013
+mai mere liye bol raha hu,I am speaking for myself.,maee mere lie bol raha hu,I am talking to you for my sake.,11.70899539,30.52909407
+agr baat krni hai or to,If you want to talk or to.,agar baat karanee hai aur toh,If there is something to talk about then.,11.59119923,19.41656163
+ms gumnam baato me to mai ni jeet paunga tumse,"""I will definitely win this game with you.""",miss gumnam baato mein to maee naee jeet paunga tumase,"If I miss the bus, I will definitely lose, you will win.",11.5327068,39.95150829
+delhi wale rapist hote hain bye,Delhi-based rapists exist.,delhi vaale rapist hote hain bye,There are rapists in Delhi.,11.52159099,36.26374735
+haan bhai pr hum to tom cruise h fir bhi yrr,"Yes, brother, we are like Tom Cruise, but still.",haan bhaee par ham to tom cruise h phir bhee yaar,"""Yes sister, but we are Tom Cruise again.""",11.49875956,41.70069796
+ya ya i know to fir to acha h apke liye,"Yes, I know to do it for you.",yes yes i know toh phir toh achchha hai aapake lie,"""Yes yes I know then it's good for you""",11.35508582,33.04638949
+tumne abhi kaha pass ho jaunga,You have just said that you will pass.,tumane abhee kahaan pass ho jaoonga,You will soon find yourself at a pass.,11.33958222,30.22929538
+ab 24 ka hone wala hu,I am going to be 24 years old.,ab chaubsa ka hone vaala hu,I am about to become a grandfather.,11.33958222,15.93385462
+i think mere liye to badhiya ni h,"""I think it's good for me.""",i think mere lie to badhiya naee h,I think lying is not good.,11.33958222,30.23131299
+n bimaar insaan ko jyada tang ni karte,A sick person should not be scolded more.,na beemaar insaan ko jyaada tang naee karate,Don't make a sick person more miserable.,11.33958222,33.55647152
+wo bure hote hai jo aisa krte hai,He is very arrogant who does such things.,vo bure hote hai jo aisa karate hai,Those who do such things are considered wrong.,11.33958222,35.26168811
+uske aage kr ke koun se jhande gadh loge,"""Who will be left to follow him after he has gone ahead?""",usake aage kar ke kaun se jhande gadh loge,"""Who will go ahead with their flags""",11.11492478,34.08562194
+nahi main bass naye naye features exlpore karta rehta hun to ye naya dikha hai,"""No, I don't keep exploring new features, this is something new.""",nahin main bas nae nae features exlpore karata rahata hoon to ye naya dikha hai,"""I am not going to explore any new features, I am just showing this new one.""",11.09618908,35.26449926
+apni jaan ko dekh to lu,"""Look at your life.""",apanee jaan ko dekh to loo,"""See your life, you will find peace.""",11.0914776,25.8755635
+aur seniors ko jaante hain hum iss liye pata hai,"And seniors know, we have found this out.",aur seniors ko jaanate hain ham is lie pata hai,And we know that seniors know this.,11.04479557,45.40091746
+hao teri maa ki bhi beti chodunga,I will not translate that sentence.,ho teree maan kee bhee betee chhodoonga,"I will leave you too, my brother.",10.92329991,17.43565546
+but tumhe number dena thikk hoga ky,"""But you will think it's right to give me the number.""",but tumhe number dena theek hoga kya,"""But will it be okay to give you the number?""",10.88697221,42.57767484
+likha hi itta solid to kya krun,Written is it so solid what to do.,likha hee itta solid to kyaan karoo,Written here it is solid to what can I do.,10.79803345,36.68851194
+wese bc tune abhi takk apna naam nahi bataya,We have not yet told you our name.,vaise bas toone abhee takk apana naam nahin bataaya,You have not told me your name so far.,10.72925619,45.75660112
+to bta do kya bnne layak ho yr,"What is to be told, is it worthy of being done?",too bata do kya banaane laayak ho yaar,"""too bata do kya banaane laayak ho yaar"" translates to ""too much talk, is it worthy of doing something, dude?""",10.71510053,20.99393135
+ki tum mujhe paresan nai kar sakte,You can't annoy me anymore.,kee tum mujhe pareshaan nai kar sakate,You can keep me puzzled.,10.68217516,22.69480499
+tumhara matha kharab ho gya hai,Your head has been ruined.,tumhaara maatha kharaab ho gaya hai,Your mother's health has deteriorated.,10.68217516,17.79416834
+abhi aaj hi ek ne trust thoda hai,"""Someone has trusted a little bit just today.""",abhee aaj hee ek ne trust thoda hai,There is a little trust today.,10.60031338,51.54415635
+mujhe leni ho to kse dogi,"If you have to take me, then how long will it take.",mujhe lenee ho to kaise dogee,"If you want to take it, how much will it cost?",10.57107086,33.87637969
+toh aapko saare chats dikhte hai kya,"So you can see all the chats, right?",toh aapako saare chats deekhate hai kya,Do you see all my chats?,10.55267032,40.13902967
+ms gumnam birth date bhi gumnam hai kya,Is the birth date of MS also unknown?,mis gumnam birth date bhee gumnam hai kya,Is gumnam birth date bhee gumnam hai kya.,10.55267032,26.99848064
+to kisi frnd se puch lo agal bagal,Ask someone you know.,to kisee friend se poochh lo agal bagal,Ask to a close friend.,10.40059769,12.26171024
+mja ni aa ra tu baccha h,You are my child.,maja nahin aa ra too bachcha h,The child is not coming.,10.40059769,17.93869888
+jb jaane k mai ldka hu saalo ne disconnect kr diye,"When I told him that I am a man, the fool disconnected.",jab jaane ke mein ladaka hun saalo ne disconnect kar die,"When I was about to leave, the old man disconnected.",10.22400368,44.58041736
+is no me msg krne me sharaam atti hai kya,"Is no me msg krne me sharaam atti hai kya 
+
+Translation: ""Is there any harm in not sending me a message?""",is number mein message karane mein sharm aatee hai kya,"Is number mein message karane mein sharm aatee hai kya? 
+
+Translation: Is there any shame in sending a message through this number?",10.17174346,41.28785097
+yaar jo bhi ho na mast ho tum,"Friend, no matter what happens, don't get too excited.",yaar jo bhee ho na mast ho tum,"Friend, whoever you are, don't be foolish.",10.12799301,30.50418721
+din me jyada disturb ni karna aapko,"""Try not to disturb me too much during the day.""",din mein jyada disturb nahin karnaa aapko,"In the day, do not disturb you too much.",10.04916996,45.70746152
+ek to tum bura bahut jldi maan jati ho,You consider me very bad for a long time.,ek to tum bura bahut jaldee maan jaatee ho,You are considered very bad and impatient.,9.980099404,38.02280397
+tri maa he wo jsei bhi he,He is the one who is also like that.,teree maan he vo jaise bhee he,He is like any other man.,9.980099404,24.86312111
+acha suniye ek baat kehna tha ap se,"Listen carefully, I had something to tell you.",achchha sunie ek baat kahana tha aap se,You wanted to tell something good to me.,9.980099404,36.44480601
+tumne mujhese baat ki thi tohde din pehle,You had talked to me the day before yesterday.,tumane mujhase baat kee thee thode din pahale,You were talking to me a few days ago.,9.980099404,24.28291253
+ni din bhi nind ni aati hai,"Even on these days, I don't get sleep.",nahi din bhi neend nahi aati hai,I don't sleep even at night.,9.980099404,39.58643264
+pr yaahan kisi ko ladka hun btate hi log chat off kr dete hain,"People tell me that I am a boy, but as soon as they do, everyone starts to shut off the chat.",par yahaan kisee ko ladaka hoon bataate hee log chat off kar dete hain,"Here is the Standard English translation of the given Hinglish sentence:
+
+""Here, no one dares to argue, as soon as you start talking, people turn off the chat.""",9.847498286,24.84932904
+gussa jaldi aata hai kya tumhe,Do you get angry quickly?,gussa jaldee aata hai kya tumhe,Are you in a hurry?,9.652434877,17.97360897
+agar ap khte but jn phchan krni thi,If you wanted to ask but couldn't.,agar aap kahate but jn pahachaan karanee thee,If you were to say but jump to a conclusion.,9.545138913,23.0289969
+main 8 k neeche haath nahi lagati,I don't lag behind at 8 km.,main eight k neeche haath nahin lagaatee,"""I don't have eight hands under me.""",9.519340818,20.34980272
+suna bhai aman kya haal chaal he tere,"Listen, brother, what is your state of mind?",suna bahee aman kya haal chaal hai tere,"Listen, I know what your condition is.",9.425159511,30.5155636
+abhi to try ball kheli h abhi to puri inning baki h,"The game has just begun, the entire inning is still left.",abhee to try ball khelee h abhee to pooree inning baaki h,"The current ball has been played, the full innings is still remaining.",9.305140252,30.07548221
+acha mne shm ko kch pucha tha tumse,"""I was about to ask you something, but then I forgot.""",achchha mainne shaam ko kuchh poochha tha tumase,"""I had asked you something in the evening.""",9.103526406,36.77911339
+bothot dekhe aapke jaise fake id waalo ko,Both of us saw fake id holders like you.,bahot dekhe aapake jaise fake identity vaalo ko,"""Have seen many like you, fake identity holders""",9.030367376,34.75812122
+us chakkar mei leave ho gya,We have been left in a mess.,us chakkar mein leave ho gaya,We got stuck in a loop and had to leave.,9.027235034,13.92439986
+soluchan ka nasha chadhaya hai kabhi,The intoxication of solitude has increased sometimes.,soluchan ka nasha chadhaaya hai kabhee,"The given Hinglish sentence translates to: ""Soluchan's intoxication has been increased sometimes.""",8.993236413,39.0041028
+kitna time lagega station jaane me,How much time will it take to go to the station?,kitana time lagega station jaane mein,It will take some time to reach the station.,8.913765521,42.11855335
+ahhhhhh gira di babu love u babu,"""Ah, my dear, I love you.""",ah gira dee baaboo love you baaboo,Ah gira dee baaboo love you baaboo.,8.913765521,23.206171
+camel ka loda pakad k chalne vaale,The camel's load is being pulled.,camel ka loda pakad ke chalane vaale,The camel's owner who is holding its halter and walking.,8.820727472,26.05699685
+ab aise bol k mko jalao mt tum,Don't talk to me like that.,ab aise bol ke mko jalao mat tum,Don't provoke me with such words.,8.643019616,17.37650429
+pic deni h to do ni to rhne do,"""Take a picture, don't deny, it's time to remember.""",picture denee hai toh do nai to rahane do,"If you have a picture to give, then do it, don't stay.",8.601558512,32.82143171
+lgta h tumhe aaj tak koi ladki mili nhi yha pe tbhi tumhe doubt h,"Have you ever met a girl here, you still have doubts about it.",lagata h tumhe aaj tak koee ladakee milee nahin yah pe tabhee tumhe doubt h,"You have not met a boy yet, that's why you have doubts.",8.549161846,32.37654285
+are yr ab tmse bat krni hai to age kese hogi,"If you want to tell me something, then what will happen now?",are yaar ab tumase baat karanee hai to age kaise hogee,"If you are going to talk to me now, then how will it be?",8.527902588,28.88194167
+ms gumnam tum to softer ho rude ki jagha,"""Ms, you are softer than this place is rude.""",mis gumnam tum to softer ho rude kee jagah,"""Are you softer than me, where is your rudeness?""",8.450310993,33.21148195
+lga dete but tum mile ni na tb,You are late but you have reached on time.,laga dete but tum mile naee na tab,"You keep trying but you can't succeed, then what?",8.40370376,20.27206343
+bani thi par chance nahi mara,I was born but I didn't get a chance.,baanee thee par chance nahin maara,You accidentally hit me by chance.,8.392229813,24.74138165
+muje lga jaatni sy kch dosti hogi,"""I will have some friendship with these acquaintances.""",mujhe laga jaatanee see kach dostee hogee,I will feel connected to see old friends.,8.295193507,27.2337503
+itna bata arya sush ka naam suna h,"""Itna bata Arya Sush ka naam suna hai.""",itana bata arya sush ka naam suna hai,The name of Itana Bata Arya Sush has been heard.,8.295193507,33.88627154
+bhai ladki expect karna toh chodd hi do idhar,"Brother, if the girl is expecting, then just let it be here.",bhaee ladakee expect karana toh chhod hee do idhar,"""Brother, stop expecting from the boy over here.""",8.2259647,40.02796875
+ha naseeb m hoga toh mil jate h,"If fate is with me, then we will meet.",ha naseeb mein hoga to mil jaate h,"If it happens in my fate, then I will get it.",8.224725028,29.39740034
+par waha pe bhi toh dikhta hai na,It is visible there as well.,par vaha pe bhee toh dikhata hai na,"""Even by the river, it is visible.""",8.208611846,37.34916389
+gumnam rehke tali bajana hi sahi hai,It is right to make a loud noise while staying unknown.,gumnam rahake taalee bajaana hee sahee hai,It is perfectly fine to have a loudspeaker at an unknown place.,8.201060181,27.71393279
+bhai yaha khud ko nhi mil rahi h aur tujhe dilau,"Brother, I am not finding myself here and I am giving you.",bhaee yahaan khud ko nahin mil rahee h aur tujhe dilau,"""Brother, you are not finding yourself here and you are giving me your heart.""",8.181312409,48.55989436
+kya tumhari b exam chal rahi h,Is your exam going on?,kya tumhaaree bhee exam chal rahee hai,Are you also having an exam?,8.170609724,21.9237836
+are iitna bhi khush nahi hoiye,I am not that happy.,are itana bhee khush nahin hoiye,Are you also not feeling happy?,8.170609724,16.05090955
+jaldi se udna sekh jao na,"Learn quickly, don't delay.",jaldee se udana seekh jao na,Don't learn to fly hastily.,8.116697887,21.57670048
+hm khud hi uda lete h,We ourselves are lifted up.,hm khud hee uda lete h,He himself is very arrogant.,8.116697887,14.19270698
+ab koi to chotta hota hai,There must be someone smaller.,ab koee toh chhota hota hai,Something is always small.,8.116697887,19.86682244
+dek raha hai bhai tu psyco hai,"You are trying to be smart, you are a psycho.",dek raha hai bhaee too psycho hai,"He is warning you, sister, he is too psycho.",8.054496385,25.37770317
+andar legi to mze k sath aur bhi aaega,"If I go inside, more people will come with me.",andar legee to maje ke saath aur bhee aaega,"""Something will also come with it.""",8.054496385,31.17104498
+n koi tablet le lena ms gumnam,No one should take any tablet.,and koee tablet le lena miss gumanaam,"And take one tablet, Miss Gumanaam.",8.051153633,28.90071167
+abhi to bole waisi lagti hi nai jaisa bata rai thi,"The given Hinglish sentence translates to Standard English as: 
+
+""Abhi to bole waisi lagti hi nai jaisa bata rai thi."" 
+
+This translates to: 
+
+""Abhi to bole waisi lagti hi nai jaisa bata rai thi.""",abhee to bole vaisee lagatee hee nahin jaisa bata rai thee,"""Abhee to bole vaisee lagatee hee nahin jaisa bata rai thee"" translates to ""Abhee to bole vaisee lagatee hee nahin jaisa bata rai thee""",8.035540037,45.14686908
+han id wala msg abhi dekha wo maine nai dekha tha,"I haven't seen this message yet, I had seen it for the first time.",haan identity vaala message abhee dekha vo mainne nahin dekha tha,"""Yes, I have seen the identity-based message, I hadn't seen it before.""",7.958506347,40.6128241
+anjaan jagah p kaun apna real name batata h,"""Unknown place, who tells his real name""",anajaan jagah par kaun apana real name bataata hai,"""Whoever is telling their real name at an unknown place?""",7.817610447,39.62791277
+bhai you become chutiya by friend finder,"You become a fool by friend finder, brother.",bhaee you become chutiya by friend finder,"""Brother, you are becoming foolish by using friend finder.""",7.817610447,41.97814027
+ek to thnd lg rhi h train me,One of the trains is getting late.,ek to thand lag rahee hai train mein,One is feeling cold in the train.,7.809849842,34.97436191
+ksi language me bat kr rahe ho ap,"You are speaking in the Hinglish language, what are you saying?",kis language mein baat kar rahe ho aap,What language are you speaking?,7.768562846,56.2083938
+koi rehte hai unhe sirf opposite gender wale chahiye rehte,"Someone is living, they should only live with the opposite gender.",koee rahate hai unhen sirph opposite gender vaale chaahie rahate,"""Only opposite gender people should stay with them.""",7.768562846,49.30655086
+waise ek baat batao aapko batane me kya prob hai,"Actually, tell me one thing, what's the problem you have in telling me?",vaise ek baat batao aapako bataane mein kya problem hai,What is the problem in telling you something?,7.655122721,52.53852021
+nhi yrr koi ladki h he nhi,He is not a girl.,nahin yaar koee ladakee h hee nahin,"No, no one is a boy.",7.654112967,12.99020695
+hnn maybe around 4 ya 5 tk,Maybe around 4 or 5.,haan maybe around four ya five tk,"Yes, maybe around four or five.",7.654112967,37.28821882
+mujhe khid bura lgta tha ki yaar male bolte hi log chat stop kr dte hain,"""I felt that, my friend, as soon as men started talking, people would stop chatting.""",mujhe kitana bura lagata tha kee yaar male bolate hee log chat stop kar dete hain,"The given Hinglish sentence translates to: 
+
+""It used to bother me a lot that guys would stop chatting when they started talking about males.""",7.581138832,32.41545949
+fr badnam hoti na hmare liye,"For bad name, it gets done, not for us.",phar badanaam hotee na hamaare lie,Don't let bad reputation happen to us.,7.495553473,15.37161181
+koi ladki yeh app use nhi krti,No girl does this with you.,koee ladakee yah app use nahin karatee,The boy does not use this app.,7.492442692,19.72259464
+nahi lode teri mar ke rahunga,I will not live without you.,nahin lode teree mar ke rahoonga,I won't leave you even after death.,7.492442692,13.37019951
+ladkiyan dete hain ye ki nahi,"Girls are saying this, no.",ladakiyaan dete hain ye kee nahin,"Ladies give, this is not done.",7.492442692,16.7571911
+physicly hr tym nhi kbhi ye pyar bhi kro,"Physically, he doesn't have time, but this love is also done.",physically har time nahin kabhee ye pyaar bhee karo,"Physically hard times are not always, you also do this love.",7.474875887,42.97824593
+ha sayad sahi bol rahi mumbai police,"She is probably right, Mumbai Police.",hai sayad sahee bol rahee mumbai police,"Yes, it seems like the Mumbai Police is speaking the truth.",7.43376166,28.91453234
+sorry bro hm 2 min pehle hi mile the,"Sorry, we met 2 minutes ago.",sorry brother ham do minute pahale hee mile the,"Sorry brother, we had to wait for two minutes to meet.",7.43376166,24.3163828
+aree jo meine gaali boli wo tumse badi wali thi,"The Hinglish sentence ""aree jo meine gaali boli wo tumse badi wali thi"" translates to ""the insult I gave you was much bigger than mine.""",aaree jo mainne gaalee bolee vo tumase badee vaalee thee,"The Hinglish sentence translates to: ""Are you the one I've been arguing with, you were very stubborn.""",7.425868202,42.29571195
+chadhi to wo pehle se rhti wo poo wala atitude leke,"She has a stubborn attitude, she always argues.",chadhi to vo pahale se rahatee vo poo vaala atitude leke,"She has been maintaining that attitude since the beginning, like a worshipper.",7.403547873,22.13158281
+humara sab ka sath me hi hota tha,We were all together.,hamaara sab ka saath mein hee hota tha,Everything used to be together with us.,6.971729122,23.60395492
+bhai tunde ka kya haal hai,What is the condition of Bhai Tunde?,bhaee tunde ka kya haal hai,"The brother Tunde, what is his condition?",6.892168295,40.69217792
+bula bas gum ta reh ta hu aa jau ga kota,"I'm not sure what the Hinglish sentence means, but I can try to translate it into Standard English. 
+
+The sentence ""bula bas gum ta reh ta hu aa jau ga kota"" could be translated to ""I am going to Kota, I have to stay there for a while.""",bula bas gam ta rah ta hu aa jaoo ga kota,"""Let's go to Kota, I am going there, you come along.""",6.884322566,27.76001601
+kuch kr b nhi skte they,Some things couldn't be done.,kuchh kar bhee nahin sakate the,They were unable to do anything.,6.870636428,19.36690117
+propse to tb krte h yr jb koi psnd aaye,"Propose to TB, keep working, your job when someone comes.",propose to tab karate h yar jab koee pasand aaye,Propose to tab karate h yar jab koi pasand aaye.,6.837203339,23.76067733
+tu kha ka rhne wala h,You are a person who eats.,too kha ka rahane vaala hai,The one who is going to bat.,6.770186229,13.22119502
+mai janshatabdi se return ho rai,I am returning by Jan Shatabdi.,maee janshatabdi se return ho rai,The train is returning from January 26th.,6.770186229,28.02023446
+na bhai ib tak to na mili koi,"No brother, I haven't found anything yet.",na bhaee abhee tak to nae milee koee,"We haven't met yet, sister.",6.74255593,28.52684528
+are category to general hi hai,This is the category to general hi hai.,are category to general hee hai,There is a general category.,6.74255593,49.01894821
+acha kyun tumhare aas pass ladkiyo ka aakal padha hai,Why is it that you have read the book 'Akal' by the girls passing by your house?,achchha kyon tumhaare aas paas ladakiyon ka aakaal padha hai,Why is there a sense of unease among the girls around you?,6.722636788,30.83717122
+gadhon se ghr mei to kuch hota ni hai to clg aake bacho ki lete hai,"From the house to the college, if nothing happens, then take the children.",gadhon se ghar mein to kuchh hota nahin hai to college aake bacho kee lete hai,"""Nothing much happens at home, so they take the kids to college.""",6.690080689,41.01528667
+basss jyada gussa mat hona kabhi,"""Never get too angry.""",bas jyaada gussa mat hona kabhee,"""Bas jyaada gussa mat hona kabhee"" translates to ""Don't get too angry ever.""",6.683870834,20.41337338
+koi ladki ni mili abhi tk use,No one has been found for him yet.,koee ladakee nahin milee abhee tak use,"The given Hinglish sentence translates to Standard English as: 
+
+""No boy has met him yet.""",6.638158686,12.88204321
+ladke hi female ban k baat karte h,Only males are talking about becoming females.,ladake hee female ban ke baat karate h,The male is talking to a female.,6.567274736,39.75655584
+to phirrr chat kispe karte ho,To whom do you keep chatting?,to phir chat kisape karate ho,To chat with someone again.,6.567274736,19.11456629
+kuch nahi pani pine gye thi,We haven't had any water to drink.,kuchh nahin paanee peene gae thee,"Some did not drink, they went.",6.567274736,21.47762053
+utna hi m b leti hu,I am let down so much.,utana hee main bhee letee hu,"""I too will take it""",6.567274736,9.326946362
+apna dasso kn se branch se ho,Your own servant from the branch.,apna dasso kaun se branch se ho,What is your father's branch?,6.567274736,26.64494236
+dekhte hain kabi mil jaye to,If we see each other sometime.,dekhate hai kabi mil jae to,If you ever get a chance to see.,6.495032985,19.00483092
+mrzi hni btana toh chat disconnect kr or chlte bno,"If you are annoyed, then disconnect the chat and leave it.",marzee hni bataana toh chat disconnect kar or chalate bano,"If you want to know the reason for the chat disconnect, then chat gets disconnected and you move on.",6.400014836,30.31058782
+mera v 3 misdem rehta tha,My room used to cost 3 million rupees.,mera v 3 misdem rahata tha,My village had 3 misdem residents.,6.274655311,16.66240062
+kya milta hai bhai ladki ban k baat karne m,"What do you get brother, talking to a girl.",kya milata hai bhaee ladakee ban k baat karane m,"What will happen, sister, when a girl is made to talk about marriage.",6.261486344,19.95890557
+ab jo btao vo sch btana,"When you tell, he will understand.",ab jo batao vo sach bataana,"""Whatever you say, tell the truth.""",6.082317173,18.81447025
+janpehcan nehi paise kene cele aye vikari kehikaa,"""Janpehcan nehi paise kene cele aye vikari kehikaa"" translates to ""I didn't know about the money, how did you come to know about it?""",janapahachaan nahin paise kene cele aye vikari kehikaa,"The people are not paying, how did the money come, it's a question of accountability.",6.082055311,28.32052577
+sale police me dunga tuje ruk bhadve,"""Sale police me dunga tuje ruk bhadve"" translates to ""You have sold to the police, now stop.""",sale police main doonga tujhe ruk bhadve,"Sale police main doonga tujhe ruk bhadve. 
+
+Translation: Sale police, I will catch you.",5.928330062,45.23416993
+gaali de daale ek dusre ko,Slap someone else.,gaalee de daale ek doosare ko,"""Blow on the other person.""",5.876350803,10.14332755
+to usko tinder ka option de dete,Give him the option of Tinder.,to usako tender ka option de dete,"To us, tender is an option given.",5.868924819,28.8802542
+is apps me grop chatting hi hoti h,Group chatting happens on these apps.,is applications mein group chatting hee hotee h,"In the applications, group chatting is done.",5.868924819,40.48414955
+itna sab kuch kaise kar leti ho,You do everything so effortlessly.,itana sab kuchh kaise kar letee ho,Everything is done in such a way.,5.815868174,31.63492317
+teri maa bas 6 rs leti h,Your mother charges 6 rupees.,teree maan bas chhah rs letee h,Three men are sitting at Rs 500.,5.815868174,11.06005734
+aabhi jispar chat kar rahe hai wo,The one we are talking about now.,abhee jisapar chaat kar rahe hai vo,The person who is currently having a chat.,5.795599613,16.71958952
+koshish acchi thi vaise bhai teri,"The attempt was good, so brother.",koshish achchhee thee vaise bhaee teree,"""Try to do well, sister.""",5.795599613,15.87194791
+basss notice kabhi kabhi karti ho tum,You sometimes take notice.,basss notice kabhee kabhee karatee ho tum,"""Notice is sometimes done by you.""",5.707969034,38.43903659
+first time chat kar rahe isme,"""First time chatting with him""",first time chat kar raheen isamen,We are having a first time chat.,5.69302533,44.69986656
+vahan pr toh commerece ka hai sirf,The vehicle is for commercial use only.,vahaan par toh commerce ka hai sirph,"There is commerce only on that planet, sir.",5.660233916,30.79096235
+toh bs brilliant toh tu bhi h fir,"So if you are brilliant, then you are also.",toh bas brilliant toh too bhee h phir,So basically brilliant then too also is.,5.604233375,35.71227982
+may b koi frndship vgyra ho jayr,It may become a friendship over time.,may be koee friedndship vagaira ho jara,"""May be some friendship vagaira happens""",5.522397784,33.88182978
+bhai koi ladki hi nai milti,"Brother, you don't often meet girls.",bhaee koee ladakee hee naee milatee,The sister of no man meets.,5.522397784,23.95380627
+muje lga ldki hi hogi koi sath ki,I will only get a girl as a companion.,mujhe laga ladakee hee hogee koee saath kee,I am stuck in a fight with someone.,5.522397784,12.38819938
+agar sachi me frndship krni hai to,If you really want to be friends.,agar sachchee mein friendship karanee hai toh,If there is true friendship then,5.522397784,28.2892742
+dil k armaan aansuo me beh gaye,My heart's anger has been lost in the tears.,dil ke aramaan aansuo mein bah gae,The heart's turmoil has overflowed.,5.522397784,26.04184187
+asa to kch kia bhi nhi tha,There was nothing to do.,aisa toh kuchh kiya bee nahin tha,"That was something done, I didn't do anything.",5.484411596,16.47371947
+usss wajha se bhi sar dard ho raha hoga,There will also be severe pain from the reason.,us vajah se bhee sar dard ho raha hoga,"From this source, we can also feel the pain.",5.369488568,28.05345683
+tuje koi padki mili bhai yaha pe,"You received a letter, brother, here it is.",tuje koee padki mil bhaee yahaan pe,You will find a book here.,5.30015669,17.83221585
+woh toh main tmse milta agr main ldka hota pr ldka bnke baat krne me mzaa aarha h,"If I were a man, I would meet you, but I am not a man, I am enjoying talking to you.",vah toh main tamase milata agar main ladaka hota par ladaka banake baat karane mein maza aaraha h,"He is fun to talk to, but only if I were to become a ladak, because talking while being a ladak is enjoyable.",5.146805793,23.38349405
+guy yaar ladkiya milti v hai kya idhar,"""Guy, do girls really exist here?""",gae yaar ladakiya milatee v hai kya idhar,Are you girls meeting somewhere?,4.990049702,24.58373933
+ki hilane ka nubat aa jaye,The number will come when it will be needed.,kee hilane ka naubat aa jaaye,The doorbell is ringing.,4.990049702,15.49233734
+ladki ho toh baat mat krna,"If the girl is there, then don't talk.",ladakee ho toh baat mat karana,Don't talk if you are a coward.,4.990049702,27.91988109
+badhiya h mje lo goa me,"""Let's go to Goa, I'm excited.""",badhiya h maje lo goa mein,Have a great time in Goa.,4.990049702,12.77739644
+jisme mai kisi ko bhi nai janti,In which I can get to know anyone new.,jisame main kisee ko bhee nahin jaanatee,"""Whose I do not even know""",4.990049702,16.5014621
+teri behan bhi yhi bolti hai,Your sister-in-law also says this.,teree bahin bhee yahee bolatee hai,All three sisters are also speaking the same thing.,4.955725306,22.95609032
+bhot izzat ki dhajiya udaa rahi ho,You are being highly respected.,bahot izzat kee dhajiya uda rahee ho,"""A lot of respect is being given.""",4.955725306,30.47362506
+mechanical me dur dur tak haryali nhi rhti,The mechanical me does not allow the haryali to occur.,mechanical mein door door tak hariyaalee nahin rahatee,"In mechanical, doors do not remain open.",4.932351569,32.73739985
+russian mje full deti h lekin,Russian is my full time job but I have children.,russian maje full detee h lekin,Russian majhe full detee h lekin.,4.932351569,30.50914306
+tu jhe pata nahi kya ki yaha ladkiya nahi rhti,"You don't know what, but girls don't come here.",too jhe pata nahin kya ki yahaan ladakiyaan nahin rahatee,"The given Hinglish sentence translates to Standard English as: 
+
+""I don't know what is this, that girls are not living here.""",4.87973549,20.1869073
+phy ka hi toh sabse zyada dar lagta hai,The fear of death is what scares everyone the most.,phy ka hee toh sabase zyaada dar lagata hai,"If there is a ghost, then everyone is most afraid.",4.83957687,30.40974147
+agar leave hi karni hoti to kab ka hibkar deta,"If one had to leave, when would one complain.",agar leave hee karanee hotee to kab ka hibkar deta,"If he leaves, then when will he give an explanation.",4.83957687,22.41466912
+un char logo ko chor do,"""Steal the logo of a char.""",un chaar logo ko chhod do,Leave four people behind.,4.76770702,8.369408369
+to mene konse jhande gaad liye,"To me, which flags should be brought.",to mainne konase jhande gaad lie,I have not understood the input sentence.,4.76770702,8.771929825
+off campus hi mil jaaye koi,"""Will someone meet me off campus?""",off campus hee mil jae koee,Off campus hee mil jae koee.,4.76770702,33.23367547
+papa kr rhe hai kya ho gya,Is papa kahan rahe hain kya ho gaya.,papa kah rahe hai kya ho gaya,"What has happened, is papa going somewhere?",4.76770702,15.87812419
+re bhai me bhi chora tu bhi chora batiya le hamse jara,"You are brother, I also cheated, you also cheated, let's have a bat and play.",re bhaee mein bhee chora too bhee chora batiya le hamase jara,"In the house of my brother, there is also a thief, he is also a thief, he has stolen a bat from us.",4.602947723,22.78577774
+koi ladki nhi hai iss aap p,"There is no girl, it's you.",koee ladki nahin hai is aap p,There is no input provided. Please provide the Hinglish sentence you would like me to translate into Standard English.,4.599246087,10.67281889
+apne frnz ko aise bolte bhai mai teri har se agree hu pakar ke peetega usi din,"""I will definitely agree with you on every point, brother, and I will make sure to convey this to our friends, that very day.""",apane friends ko aise bolate bhaee maee teree har se agree hu paakar ke peetega usee din,"You talk to your friends in such a way that everyone agrees with you, and then you will be left with a bitter taste for the rest of the day.",4.571351217,32.66604699
+niche wali toh mil hi jayegi,"""A suitable one will definitely be found.""",niche vaalee toh mil hee jaegee,"If you dig a little, you will find it.",4.515183688,20.64269828
+nai ms gumnam se sidha ms prakriti ban gaye,New ones have become straight natural ones.,nai miss gumnam se seedha miss prakriti ban gaye,New miss became a nature lover due to unknown reasons.,4.513617517,21.04392218
+aree puraaa le lunga tensn na l,Are you purring long tension na l.,are poora le loonga tension naa l,"Take it all, I will not have any tension.",4.513617517,20.71481868
+teri behen ya kisi ki hi to bata,"Your sister or anyone else, just tell.",teree behen ya kisee kee hee to bata,"""Tell me about your three sisters or someone else.""",4.495986993,30.44895408
+ni ni m toh uhhi krne k liye bol rahi hu,I am talking to you for a while now.,nahin nahin main toh unhee karane ke lie bol rahee hoon,"""I am not saying this to them, I am saying this to do it.""",4.484347727,12.99149888
+asehi to klte h pyar babu,"As for me, it's all about love, Babu.",asehee to karate hai pyaar baaboo,It is to karate love baby.,4.456882761,17.92994085
+iss s pehle v baat hui thi tumse,This is the first time we have talked about this.,is se pahale v baat huee thee tumase,This conversation has just begun with you.,4.456882761,17.42892191
+jiss s english m baat karni padegi,"""Whose English I will have to talk to.""",jis s english m baat karanee padegee,Those who can converse in English.,4.456882761,27.75694156
+yr yaha bs natalho rha h,You are here because you are not going to Natal.,yaar yahaan bas natalho raha h,"Friend, I am just staying here.",4.456882761,17.851625
+hmesha gand khol k khada hojata hai,"""Every morning, dust is seen lying around.""",hamesha gand khol ke khada hojaata hai,It is always standing with its doors open.,4.456882761,15.24547722
+itni padhai hi hoti to engg hi kr rhe hote,"If one studies so much, one would definitely become an engineer.",itanee padhaee hee hotee to engineer hee kar rahe hote,"If I had studied hard, I would have been doing engineering.",4.368583926,30.54033786
+hnji pr fb pe relative saare jeene nhi dete,They don't let all relatives live on Facebook.,hnji par facebook pe relative saare jeene nahin dete,"On Facebook, relatives do not let everyone know they are alive.",4.32319463,39.52249272
+itti raat mei bhi koi khali,"""It was also empty last night.""",itanee raat mein bhee koee khali,"It is a very late night, even the streets are empty.",4.32319463,20.74374299
+hnnn toh new year me ranchi kb aaana h,Toh new year me Ranchi kb aaana hai.,hnnn to new year main ranchi kab aayana h,When are we going to Ranchi for New Year?,4.266331693,20.39108296
+mahol esa banao k waha bat krne pr acha lage,Create an environment like that so it will be easy to talk there.,maahaul aisa banao ke vah baat karane par achchha lage,Create such an atmosphere that he feels good when talking about it.,4.246549373,26.65655153
+but itna hai ki maazza aa jaye,"""It's so much that it becomes enjoyable.""",but itana hai ki maza aa jaaye,But it's fun.,4.196114906,15.36910267
+kuch hi na basss kaat re h,"""Kuch hi na bass kaat re h.""",kuchh hee na basss kaat re h,Some are not listening.,4.196114906,8.254166018
+hann h rozi roti h humara,"""Half of our daily bread is rotten.""",hain h rozee rotee h hamaara,We have a red roti every day.,4.196114906,14.55130611
+number me bhi kya raakh he baby,"""Number me bhi kya raakh he baby"" translates to ""Count me in, what's left for the baby?""",number mein bhee kya rakha he baby,"What is kept in the number, baby?",4.14114133,25.22922088
+to socha yahan aake kisi ka kr lun,Thought of doing something to someone after coming here.,to socha yahaan aake kisee ka kar loon,"""Should I do something for someone when I am here?""",4.0910929,38.91745386
+or kuch btao taaki mein easily bhej sku,Or kuch batao taaki main easily bhej saku.,aur kuchh batao taaki mein easily bhej skoo,And tell me something so that I can easily send it.,4.062582855,19.03077426
+are wah ye ladki to samjhdar bhi nikli,"The given Hinglish sentence translates to: ""Are wah ye ladki to samjhdar bhi nikli"" 
+
+Standard English translation: ""Are you saying that this girl is also very intelligent?""",are waah ye ldki toh samajhdaar bhi nikli,These are the girls who are also very intelligent.,4.05185767,38.9842945
+bs tang tod kr baithe hain,"The given Hinglish sentence translates to Standard English as: 
+
+""BS is sitting with its head broken""",bas taang tod kar baithe hain,They are sitting with their feet up.,4.048892532,30.7110535
+dekata hai kohi mitil hai kinahi,"Someone has given, someone has taken, it's not known.",dekhata hai kohee mitil hai kinhee,"There is something I see, it is a little bit.",4.027248192,14.7221372
+basss msg kar lunga jab tak block ni ho jaata,The message will be delivered as long as the block is not activated.,basss message kar loonga jab tak block naee ho jaata,"""I will send the message until it gets blocked.""",4.016138436,35.47972647
+ni taa tera bandar banana hai mai,"The given Hinglish sentence translates to Standard English as: ""Is there your banana tree, I am yours.""",naee ta tera bandar banaana hai maee,You are the one who built this banana tree for me.,3.8229747,27.07994935
+ni yr itna to pta rehta h har ldki bus batati koi ni isme kya,"It is quite obvious to every girl, everyone talks about this, what is this?",naee yar itana to pata rahata h har ladakee bas bataatee koee naee isamen kya,"New friend, it's all about understanding each other, every boy has his own way of talking, but what's new in this?",3.760056686,22.11672797
+ab mili hi ho to baat kr lo thoda,"If you have already talked to me, then let's talk a little.",ab milee hee ho to baat kar lo thoda,Let's talk about it a bit.,3.737437944,33.86323953
+bhai isiliye nota hi dabane wale iss baar hum,"The given sentence is already in Standard English, so the translation is the same. 
+
+ ""Bhai, this time we are going to vote, not just for the sake of voting.""",bhaii isiliye nota hi dabane vaale is bar hamm,"Brother, that's why the one who is not even voting is the one who is going to decide this bar.",3.73458478,29.63490021
+mko ni mili na itta pyaar krne wali isliye,I am a millennial and I want to fall in love.,mujhako naee mili na itta pyaar karane vaalee isalie,I don't have the Hinglish sentence to translate. Please provide the sentence and I will translate it into Standard English.,3.701296069,10.4208819
+nd na hi tumhe 3 saal chotta kar sakta hu,And I can't cheat you for 3 years.,and na hee tumhe teen saal chhota kar sakata hoon,"And if I had the power, I could make you four years younger.",3.660348247,18.68824877
+ohkay i think tmhari hi maan leni chahiye,You should accept his explanation.,okay i think tumhaaree hee maan lenee chaahie,"""Okay, I think you should listen to me.""",3.550932349,27.46928171
+fir hilla k soo ja chutiya kaat gaya tera,You are not providing the Hinglish sentence to be translated. Please provide the sentence and I will translate it into Standard English.,phir hila ke so ja chutiya kat gaya tera,"You are joking, you fool, you are done.",3.4822709,14.71420949
+kya mil jata h ldki banke bat krne mhmmm,"What does a girl become when she gets money, huh?",kya mil jaata h ladakee banake baat karane mhmmm,Do you get what is being said when someone talks in a childish manner?,3.471023784,19.20278015
+ok kya fyda ye argument kr k ladkiyon s koi aaj tak jeeta hai jo m jeetuga,"""Is argument ko karte hue koi aaj tak jeeta hai jo main jeetunga.""",okay kya phaayada ye argument kar ke ladakiyon se koee aaj tak jeeta hai jo m jeetoonga,"""Okay, what is the harm in arguing, I have won something from girls till now which I will win.""",3.283143902,12.03550025
+hatt wohi shikaar karne aaya thaa bancho koi v nahi mili,"That one came to wreak havoc, no one was found to be the culprit.",hat vahee shikaar karane aaya tha bancho koee v nahin milee,"The hunter had come to hunt, but he did not get any prey.",3.218582627,18.84648705
+dil mil gaya tabhi baki sab lene mai mazza ayga,"""When the heart meets, then everyone else takes the rest, I will enjoy.""",dil mil gaya tabhee baakee sab lene mein mazza aagaya,"The heart met at that time, everyone enjoyed the fun of taking it.",3.211547432,37.04486271
+jitna jaruri hota bas utna hi,"""As necessary as it is, only that much.""",jitana jaruree hota bas utana hee,"The given Hinglish sentence translates to Standard English as: ""The more you desire, the more you have to climb.""",3.13307948,8.499349986
+de n snapchat fir teri chut ki pic dekh kr apna loda hilaunga,"""Send me your Snapchat for me to see your dick's picture and I'll get my dick hard.""",de na snapchat phir teree chut kee picture dekh kar apana loda hilaoonga,You will send me a Snapchat picture of your private part and then I will get excited.,3.114248477,32.1322032
+jaisaaa aaj raat feel hua aisa koi kara oaya kyaaaa,As if someone came and did something that felt like this tonight.,jaisa aaj raat feel hua aisa koee karata oaya kya,"As I feel today at night, has anyone done such a thing?",2.860344994,25.47143053
+type krne alas aata h bs,"Type krne alas aata h bs 
+
+Translation: ""It is easy to type.""",type karane aalaas aata h bas,There is no input provided. Please provide the Hinglish sentence to be translated into Standard English.,2.840389199,13.14900983
+yahan kya chudai kar wani hai,There is no translation needed as the input is already in Standard English.,yahaan kya chudai kar vaanee hai,What kind of prostitution is done here?,2.839838723,20.8577479
+wais e maze to aate pitne mei,"This is the Standard English translation of the given Hinglish sentence:
+
+""Is maze ko aate pitne se""",vais e maze to aate peetane mein,"""Go to the maze to eat peat.""",2.707657627,15.47017002
+mujhe hurt nhi karna tha usko,"You didn't provide the Hinglish sentence, please provide it so I can translate it into Standard English.",mujhe hurt nahin karana tha usako,I didn't want to hurt him.,2.664321121,19.53973118
+isme mazak kya lag raha tumko,You are being mocked.,isamen majaak kya lag raha tujhako,"What are you thinking, what's going on in your mind?",2.634191963,8.441738746
+zara b doubt ho seedhe block maar dena,"Doubt Zara, then block him straight away.",zara bhee doubt ho seedhe block maar dena,"""Zara bhi doubt ho seedhe block maar dena."" 
+
+Translation: ""Just in case there is any doubt, block it straight away.""",2.555927082,22.5369208
+acha ab assume pe aa gai,The assumption has come to a good end.,aacha ab aasume pe aa gaee,"The Hinglish sentence ""aacha ab aasume pe aa gaee"" translates to ""Now, let's assume it has come.""",2.530785652,15.53136144
+iska yr bura asr pdta h healt pe,"This is his bad habit, he is unhealthy.",isaka yar bura asar padata h healt pe,"This is the Standard English translation of the given Hinglish sentence:
+
+""Iska yar bura asar padata hai health pe""",2.527691045,13.41654487
+sale apni hi marwyga mjhe pta h,I don't understand what you are asking for. Could you please provide more context or clarify your question?,sale apanee hee marwyga mujhe pata h,"Sell your own marriage to me, I know.",2.519759344,14.42470533
+sayad chakiyo ko bi waha pelte hoge,"""Perhaps the chakiyo would have been pelleted there.""",sayad chakiyo ko bee vaha pelate honge,"The Hinglish sentence ""sayad chakiyo ko bee vaha pelate honge"" translates to ""maybe the chakiyo will get two or three hits"".",2.410288124,18.48521612
+ms gumnam diana di hai isne,"This is the Standard English translation of the given Hinglish sentence:
+
+""Ms Gumnam Diana Di Hai Isne""",miss gumanaam diana dee hai isane,The unknown girl Diana is hers.,2.276859592,19.24196274
+yaha pic shere nahi kar sak te baby,This picture cannot be shared with the baby.,yahaan picture share nahin kar sak te baby,"Here is the Standard English translation of the given Hinglish sentence:
+
+""You can't share pictures of the baby here.""",2.227374155,18.00383254
+bs ese hi sb so gae,"""Everyone went there.""",bas aise hee sab so gae,"""Bas aise hee sab so gae"" translates to ""Just like that, everyone went.""",2.211543563,20.62365192
+baat karne ke tarike se toh lagta hai,There seems to be no input provided. Please provide the Hinglish sentence you would like me to translate into Standard English.,baat karane ke tareeke se toh lagata hai,There is a tendency to talk in this way.,2.167132017,22.3499865
+yarr kay yarr plzzz yarr plzzz,"Please translate the given Hinglish sentence into Standard English. 
+
+The given Hinglish sentence is: ""yarr kay yarr plzzz yarr plzzz""
+
+The Standard English translation is: ""Please, please, please.""",yaar kya yaar please yaar please,Friend what friend please friend please.,2.144958285,19.90723392
+bs yhi nai mil pata hostel m,"This is the Standard English translation of the given Hinglish sentence:
+
+""Only this new information has been found in the hostel.""",bas yahee nai mil pata hostel m,The hostel is just new.,2.130073368,23.87022394
+tera baap ka naam nhi hai kya,"Is the input sentence in Hinglish, I will translate it into Standard English. 
+
+The input sentence is: ""Tera baap ka naam nhi hai kya""
+
+The Standard English translation is: ""Do you know your father's name?""",tera baap ka naam nahin hai kya,Is the name of your father not known?,2.092817868,25.81662946
+so razai mei niklne ka mann ni hai,"The given Hinglish sentence translates to Standard English as: ""I don't have any problem with you leaving me.""",so razai mein nikalane ka man naee hai,There is no need to go out in the cold.,2.054026831,15.36266126
+mtlb ye to vhi ho gya,It is likely to be so.,matalab ye to vhee ho gaya,"The given Hinglish sentence translates to: 
+
+""This has become a matter of fact.""",1.871638609,5.963578575
+ab koi to bada hota hi hai na,"""Ab koi to bada hota hi hai na"" translates to ""Now, someone does become big, doesn't he?""",ab koee to bada hota hee hai na,There is someone who becomes very big.,1.870971802,29.64943594
+yaha bandiya milti bhi hai kabhi,This band is also found sometimes.,yahaan bandiya milatee bhee hai kabhee,"Here is the Standard English translation of the given Hinglish sentence:
+
+""Here, we also find bandiyas sometimes.""",1.832490142,17.33183077
+ha is baar k9nsa randwa aaya hai,"This is the Standard English translation of the given Hinglish sentence:
+
+""This time, a dog has come to the house.""",han is baar kaunasa randwa aaya hai,Han is baar kaunsa randwa aaya hai.,1.79117106,11.96502373
+tu man gaya tu maha chutiya,You are a fool.,too man gaya too maha chutiya,"The given Hinglish sentence translates to ""too many people went, too big a fool"".",1.756090334,5.978995034
+bnja tu meri rani tenu mehel diva dunga bn meri mehbooba m tenu taaj pwa dunga acha h na,"You are my queen, I will illuminate the world for you, my beloved, I will decorate you with a crown, it's good, isn't it?",banja too meree raanee tanu mahal diva doonga ban meree mehabooba m tennu taaj pwa doonga achchha h na,"""I will make your palace shine, my queen Tanu, I will make it a beautiful place for you, I will make it a place where you can relax and enjoy, I will make it a place where you can be happy, I will make it a place where you can be with me, my beloved, I will make it a place where you can be with me, my love, I will make it a place where you can be with me, my heart, I will make it a place where you can be with me, my everything.""",1.745519402,13.88429635
+ha iss cheez m to koi confusion nai h,There is no confusion about this thing.,ha is cheez m to koee confusion nai h,"This is the Standard English translation of the given Hinglish sentence:
+
+""It is this thing, I don't want any confusion.""",1.65869643,18.48972278
+tameez na h tujhe ldki s bat krne ki tm jese ladko ki wajah se ladko ma naam kharab ho rha h,"""Tameez na ho tumhe ladki se baat karne ki tum jese ladko ki wajah se ladko ma naam kharab ho raha hai.""",tameej na h tujhe ladakee se baat karane kee tum jaise ladako kee vaja se ladako ma naam kharaab ho raha hai,"Your name is getting spoiled because of your talks with boys, you are like a boy, your name is getting spoiled.",1.506189323,11.77453993
+yaha kabhi ladki nei milta kia,This is never found in a girl.,yahaan kabhee ladakee nai milata kia,"Here is the Standard English translation of the given Hinglish sentence:
+
+""Here, a young girl is rarely found.""",1.266391636,9.355497311
+wahi ha na tu 2 mint phle wala,"The same is not you, 2 minutes ago.",vahee hai na too do minute pahale vaala,"This is the Standard English translation of the given Hinglish sentence:
+
+""Is is na too do minute pahale vaala""",1.263845522,9.165174487
+bs kr bhai ladki nhi hai yaha,There is no girl here.,bas kar bhaee ladakee nahin hai yahaan,"The given Hinglish sentence translates to Standard English as: 
+
+""Work is not done by a young man here.""",1.248284487,8.964028639
+arre type krte samay jb spelling mistake ko google apne aap correct kr deta hai,"""Are you the type to make mistakes in spelling, when Google itself corrects them?""",are type karate samay jab spelling mistake ko google apane aap correct kar deta hai,"There is no Hinglish sentence provided, but I can provide a translation of the given text into Standard English. 
+
+If you provide the Hinglish sentence, I can translate it into Standard English for you.",0.930470757,9.863512636
+tu bs mujhe apni pussy de dena baby,"You want to give me your cat, baby.",too bas mujhe apanee pussy de dena baby,"You want me to translate the given sentence into Standard English. The sentence is: ""too bas mujhe apanee pussy de dena baby"" 
+
+The Standard English translation is: ""Too bad, give me your pussy baby.""",0.901651484,11.65851298
+emoji m hi to asli emotions hote h,Emojis are just representations of real emotions.,emoji m hee toh asalee emotions hai h,"The given Hinglish sentence is already in Standard English, so the translation is the same. 
+
+ Emoji me hai toh asalee emotions hai.",0.784349115,18.67638532
+kyuki dramebaaz to bachpan se hi h,Because a drama enthusiast is since childhood.,kyukee draamebaaz to bachapan se hee h,"The given Hinglish sentence translates to Standard English as: 
+
+""kyukee draamebaaz to bachapan se hee hai"" 
+
+which means ""kyukee draamebaaz has been since childhood"".",0.781395078,14.92437494
+abto kia na mne aapna kaam pura,Don't bother me with your work.,abato kia na mainne apane kaam poora,I didn't receive an input sentence to translate. Please provide the Hinglish sentence you would like me to translate into Standard English.,0.688537366,5.882439071
+bhai pirse tu hi connect ho gya re,"You have connected, brother.",bhaee phirase too hee connect ho gaya re,"The Hinglish sentence ""bhaee phirase too hee connect ho gaya re"" translates to ""brother, I have finally connected"".",0.604280301,17.17591805
+mjhe bhi kabhi ka hi man karta hai musical wala but,"""I also sometimes think that the musical one is just a man.""",mujhe bhee kabhee ka hee man karata hai musical vaala but,"The given sentence is already in Standard English, so the translation is the same. 
+
+However, if you want the translation in a specific format, here it is:
+
+Standard English translation: 
+""Sometimes I feel like a musical but""",0.598139614,12.2440695
+bhai kl se ek ladki se bhi baat nhi hui ispe,"Brother, no conversation has been had with a girl since last week.",bhaee kal se ek ladakee se bhee baat nahin huee ispe,"Since there is no input sentence, I will provide a sample input sentence and the corresponding Standard English translation. 
+
+Input: ""Bhaee kal se ek ladakee se bhee baat nahin huee ispe."" 
+Output: ""Brother, I haven't talked to a boy since then.""",0.495227414,11.45589479
+theek ni hai ye mere liye,It is okay for me.,theek nahin hai ye mere lie,"This is not a sentence, it's a phrase. If you provide the complete sentence, I can translate it into Standard English.",0.406790705,3.291817931
+maii e bhi bta diya hai,You have also been told.,maee ye bhee bata diya hai,"This is already in Standard English, so the translation is the same. 
+
+""Maee ye bhee bata diya hai"" 
+
+ translates to 
+ ""It has also been told to me""",0.360673475,11.35216629
+ye to ladki ka naam ni hai kya,Is this the girl's name?,ye to ladakee ka naam nahin hai kya,"This is not a sentence, it's a phrase. If you provide the complete sentence, I can translate it into Standard English.",0.342068846,5.486306065
+are ek batt bolu galat mat samjna,"Don't understand, it's wrong, don't misunderstand.",are ek baat boloo galat mat sanjana,"Let's translate the given Hinglish sentence into Standard English. 
+
+The given Hinglish sentence is: ""are ek baat boloo galat mat sanjana""
+
+The Standard English translation is: ""Don't misunderstand, I am telling you something wrong.""",0.163073735,14.56698335
+tu pakka male hi hai kya,Are you a complete male?,too pakka male hee hai kya,"Is there something specific you'd like me to translate? If so, please provide the Hinglish sentence and I'll do my best to translate it into Standard English.",0.148662507,4.733889755
+saale jala rha hai teri toh,You are on fire.,saale jala raha hai teree toh,"The entire sentence is already in Standard English, so the translation is the same. 
+
+""Saale jala raha hai teri toh"" 
+
+This means ""You are being scolded, isn't it?""",0.047982925,4.953414566
+par samjh ni aa raha kya puchu,Are you coming to understand?,par samajh naee aa raha kya puchhu,"Is the given text in Hinglish, it seems to be a phrase that is not fully understood. If you could provide more context or clarify what you are trying to understand, I would be happy to assist you further.",0.037694925,11.5425826
